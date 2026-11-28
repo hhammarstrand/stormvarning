@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28T18:26:00.747Z",
-  "next_update": "2026-11-28T18:37:00.000Z",
+  "updated": "2026-11-28T23:58:38.996Z",
+  "next_update": "2026-11-29T00:07:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
@@ -17,7 +17,7 @@
   },
   "anomaly": {
     "active": false,
-    "baseline": 94,
+    "baseline": 93,
     "delta": 0
   },
   "level_since": "2026-10-31T05:28:20.950Z",
