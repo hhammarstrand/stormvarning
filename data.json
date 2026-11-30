@@ -1,16 +1,16 @@
 {
-  "updated": "2026-11-30T04:08:55.556Z",
-  "next_update": "2026-11-30T04:37:00.000Z",
+  "updated": "2026-11-30T16:07:15.172Z",
+  "next_update": "2026-11-30T16:37:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
-  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 2 svensk-akuta signaler, 22 aktivt utnyttjade sårbarheter, 19 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
-  "score": 92,
+  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 21 aktivt utnyttjade sårbarheter, 19 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
+  "score": 94,
   "indicators": {
     "total_signals": 24,
-    "sweden_relevant": 2,
-    "sweden_acute": 2,
-    "actively_exploited": 22,
+    "sweden_relevant": 3,
+    "sweden_acute": 3,
+    "actively_exploited": 21,
     "critical": 7,
     "authority_alerts": 19,
     "kev_recent": 16
@@ -18,12 +18,27 @@
   "anomaly": {
     "active": false,
     "baseline": 93,
-    "delta": -1
+    "delta": 1
   },
   "level_since": "2026-10-31T05:28:20.950Z",
   "de_escalation": null,
   "down_streak": 0,
   "events": [
+    {
+      "title": "AI-assisterade cyberangrepp och vikten av grundläggande cybersäkerhetsarbete",
+      "source": "CERT-SE",
+      "region": "SE",
+      "date": "2026-11-30T08:00:00.000Z",
+      "link": "https://www.cert.se/2026/11/AI-assisterade-cyberangrepp-och-vikten-av-grundlaggande-cybersakerhetsarbete.html",
+      "summary": "<p>NCSC publicerade i fredags en artikel om AI-assisterade cyberangrepp och vikten av grundläggande cybersäkerhetsarbete. Från flera länder finns rapporter om att AI-verktyget Artex använts vid angrepp mot bland annat energi-, finans- samt hälso- och sjukvårdssektorn. Artex är e…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": false,
+        "incident": true,
+        "swedenRelevant": true,
+        "cve": null
+      }
+    },
     {
       "title": "Kritisk sårbarhet i Apache Axis",
       "source": "CERT-SE",
@@ -367,21 +382,6 @@
         "incident": false,
         "swedenRelevant": false,
         "cve": "CVE-2026-131914"
-      }
-    },
-    {
-      "title": "Exploitation of vulnerabilities affecting Citrix NetScaler ADC and Citrix NetScaler Gateway",
-      "source": "NCSC-UK",
-      "region": "INT",
-      "date": "2026-09-28T12:00:00.000Z",
-      "link": "https://www.ncsc.gov.uk/news/exploitation-of-vulnerabilities-affecting-citrix-netscaler-adc-and-citrix-netscaler-gateway",
-      "summary": "The NCSC is urging UK organisations to promptly mitigate vulnerabilities affecting Citrix NetScaler ADC and Gateway, two of which are being actively exploited.",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
       }
     }
   ],
