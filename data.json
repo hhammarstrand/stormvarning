@@ -1,24 +1,24 @@
 {
-  "updated": "2026-11-30T16:07:15.172Z",
-  "next_update": "2026-11-30T16:37:00.000Z",
+  "updated": "2026-12-01T07:14:00.775Z",
+  "next_update": "2026-12-01T07:37:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
   "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 21 aktivt utnyttjade sårbarheter, 19 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
-  "score": 94,
+  "score": 93,
   "indicators": {
     "total_signals": 24,
     "sweden_relevant": 3,
     "sweden_acute": 3,
     "actively_exploited": 21,
-    "critical": 7,
+    "critical": 4,
     "authority_alerts": 19,
-    "kev_recent": 16
+    "kev_recent": 15
   },
   "anomaly": {
     "active": false,
     "baseline": 93,
-    "delta": 1
+    "delta": 0
   },
   "level_since": "2026-10-31T05:28:20.950Z",
   "de_escalation": null,
@@ -70,36 +70,6 @@
       }
     },
     {
-      "title": "CVE-2026-132165: Drupal Core Remote Code Execution Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-11-24T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
-      "summary": "Drupal Core – Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinst…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-132165"
-      }
-    },
-    {
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "source": "BleepingComputer",
-      "region": "INT",
-      "date": "2026-11-27T17:06:13.000Z",
-      "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-      "summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
-      "flags": {
-        "activelyExploited": true,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
       "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
       "source": "The Hacker News",
       "region": "INT",
@@ -145,18 +115,33 @@
       }
     },
     {
-      "title": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE",
-      "source": "The Hacker News",
+      "title": "CVE-2026-125160: TYPO3 CMS Information Disclosure Vulnerability",
+      "source": "CISA KEV",
       "region": "INT",
-      "date": "2026-11-23T09:11:56.000Z",
-      "link": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
-      "summary": "Cybersecurity researchers have urged users to discontinue using a legacy ASP.NET anti-CSRF library named Idunno.AntiCsrf (\"Idunno.AntiCsrf.dll\") following the discovery of a critical vulnerability that has been exploited in the wild. The vulnerability, tracked as CVE-2026-131914…",
+      "date": "2026-11-30T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+      "summary": "TYPO3 TYPO3 CMS – TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cr…",
       "flags": {
         "activelyExploited": true,
-        "critical": true,
+        "critical": false,
         "incident": false,
         "swedenRelevant": false,
-        "cve": "CVE-2026-131914"
+        "cve": "CVE-2026-125160"
+      }
+    },
+    {
+      "title": "CVE-2026-61500: Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-11-30T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+      "summary": "Rejetto HTTP File Server (HFS) – Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login respons…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-61500"
       }
     },
     {
@@ -355,33 +340,48 @@
       }
     },
     {
-      "title": "CVE-2026-132224: Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
-      "source": "CISA KEV",
+      "title": "Exploitation of vulnerabilities affecting Citrix NetScaler ADC and Citrix NetScaler Gateway",
+      "source": "NCSC-UK",
       "region": "INT",
-      "date": "2026-11-24T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224",
-      "summary": "Optimizely Web Experimentation – Optimizely Web Experimentation contains an external control of critical state data vulnerability in its account signup flow that could allow an attacker to impersonate existing customer users and modify Project JavaScript. Successful exploitation…",
+      "date": "2026-09-28T12:00:00.000Z",
+      "link": "https://www.ncsc.gov.uk/news/exploitation-of-vulnerabilities-affecting-citrix-netscaler-adc-and-citrix-netscaler-gateway",
+      "summary": "The NCSC is urging UK organisations to promptly mitigate vulnerabilities affecting Citrix NetScaler ADC and Gateway, two of which are being actively exploited.",
       "flags": {
         "activelyExploited": true,
         "critical": false,
         "incident": false,
         "swedenRelevant": false,
-        "cve": "CVE-2026-132224"
+        "cve": null
       }
     },
     {
-      "title": "CVE-2026-131914: Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
-      "source": "CISA KEV",
+      "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
+      "source": "The Hacker News",
       "region": "INT",
-      "date": "2026-11-24T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131914",
-      "summary": "Idunno AntiCsrf – Idunno AntiCsrf contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via object injection. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are a…",
+      "date": "2026-11-26T07:02:34.000Z",
+      "link": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
+      "summary": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: 9.8), has been described as a case of improper checking for unusual or exceptional conditions.…",
       "flags": {
         "activelyExploited": true,
         "critical": false,
         "incident": false,
         "swedenRelevant": false,
-        "cve": "CVE-2026-131914"
+        "cve": "CVE-2026-136716"
+      }
+    },
+    {
+      "title": "⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-11-23T15:10:48.000Z",
+      "link": "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
+      "summary": "A stolen key. A trusted message. A routine update. None of these looks like the start of a major security problem. That's partly why they work. Attackers don't always need to break down a door. Sometimes they just use one that's already open. This week's stories show how quickly…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": null
       }
     }
   ],
@@ -408,7 +408,7 @@
       "name": "CISA KEV",
       "region": "INT",
       "ok": true,
-      "count": 16
+      "count": 15
     },
     {
       "name": "CISA",
