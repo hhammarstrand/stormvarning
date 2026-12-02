@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-01T07:14:00.775Z",
-  "next_update": "2026-12-01T07:37:00.000Z",
+  "updated": "2026-12-02T04:56:31.238Z",
+  "next_update": "2026-12-02T05:07:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
-  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 21 aktivt utnyttjade sårbarheter, 19 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
-  "score": 93,
+  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 9 aktivt utnyttjade sårbarheter, 12 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
+  "score": 87,
   "indicators": {
     "total_signals": 24,
-    "sweden_relevant": 3,
+    "sweden_relevant": 4,
     "sweden_acute": 3,
-    "actively_exploited": 21,
-    "critical": 4,
-    "authority_alerts": 19,
-    "kev_recent": 15
+    "actively_exploited": 9,
+    "critical": 8,
+    "authority_alerts": 12,
+    "kev_recent": 5
   },
   "anomaly": {
     "active": false,
     "baseline": 93,
-    "delta": 0
+    "delta": -6
   },
   "level_since": "2026-10-31T05:28:20.950Z",
   "de_escalation": null,
@@ -100,21 +100,6 @@
       }
     },
     {
-      "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-11-24T06:02:45.000Z",
-      "link": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two flaws impacting N-able MailAssure and MONAI Label to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The critical vulnerabilities are listed below - CV…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
       "title": "CVE-2026-125160: TYPO3 CMS Information Disclosure Vulnerability",
       "source": "CISA KEV",
       "region": "INT",
@@ -190,156 +175,6 @@
       }
     },
     {
-      "title": "CVE-2026-103406: Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-11-25T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406",
-      "summary": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router – Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbit…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-103406"
-      }
-    },
-    {
-      "title": "CVE-2026-133469: Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-11-25T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469",
-      "summary": "Vates Xen Orchestra – Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication toke…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-133469"
-      }
-    },
-    {
-      "title": "CVE-2025-41450: Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-11-25T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-41450",
-      "summary": "Danfoss AK-SM 800A Series – Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store names.",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2025-41450"
-      }
-    },
-    {
-      "title": "CVE-2023-25914: Danfoss AK-SM 800A Series Path Traversal Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-11-25T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-25914",
-      "summary": "Danfoss AK-SM 800A Series – Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface.",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2023-25914"
-      }
-    },
-    {
-      "title": "CVE-2023-25915: Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-11-25T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-25915",
-      "summary": "Danfoss AK-SM 800A Series – Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system.",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2023-25915"
-      }
-    },
-    {
-      "title": "CVE-2026-133324: Mitel MiCollab Not Failing Securely Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-11-25T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133324",
-      "summary": "Mitel MiCollab – Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions.",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-133324"
-      }
-    },
-    {
-      "title": "CVE-2026-133275: Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-11-25T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133275",
-      "summary": "Mitel MiCollab – Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an unauthenticated attacker to upload arbitrary files.",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-133275"
-      }
-    },
-    {
-      "title": "CVE-2026-133311: Mitel MiCollab Weak Authentication Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-11-25T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133311",
-      "summary": "Mitel MiCollab – Mitel MiCollab contains a weak authentication vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to access sensitive information using a specific system-generated random identifier or pre-staged co…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-133311"
-      }
-    },
-    {
-      "title": "CVE-2026-133303: Mitel MiCollab XML Injection Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-11-25T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133303",
-      "summary": "Mitel MiCollab – Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious content.",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-133303"
-      }
-    },
-    {
-      "title": "CVE-2026-133323: Mitel MiCollab OS Command Injection Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-11-25T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133323",
-      "summary": "Mitel MiCollab – Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system c…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-133323"
-      }
-    },
-    {
       "title": "Exploitation of vulnerabilities affecting Citrix NetScaler ADC and Citrix NetScaler Gateway",
       "source": "NCSC-UK",
       "region": "INT",
@@ -370,18 +205,183 @@
       }
     },
     {
-      "title": "⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble",
-      "source": "The Hacker News",
+      "title": "Siemens Industrial Software Products",
+      "source": "CISA",
       "region": "INT",
-      "date": "2026-11-23T15:10:48.000Z",
-      "link": "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
-      "summary": "A stolen key. A trusted message. A routine update. None of these looks like the start of a major security problem. That's partly why they work. Attackers don't always need to break down a door. Sometimes they just use one that's already open. This week's stories show how quickly…",
+      "date": "2026-11-17T12:00:00.000Z",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-321-04.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Bro…",
       "flags": {
-        "activelyExploited": true,
-        "critical": false,
+        "activelyExploited": false,
+        "critical": true,
         "incident": false,
         "swedenRelevant": false,
         "cve": null
+      }
+    },
+    {
+      "title": "Siemens Industrial Automation Software Products",
+      "source": "CISA",
+      "region": "INT",
+      "date": "2026-11-17T12:00:00.000Z",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-321-03.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Bro…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": null
+      }
+    },
+    {
+      "title": "Japan's largest power company JERA hacked, operations unaffected",
+      "source": "BleepingComputer",
+      "region": "INT",
+      "date": "2026-12-01T14:18:36.000Z",
+      "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+      "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
+      "flags": {
+        "activelyExploited": false,
+        "critical": false,
+        "incident": true,
+        "swedenRelevant": false,
+        "cve": null
+      }
+    },
+    {
+      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-12-01T10:23:27.000Z",
+      "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+      "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": false,
+        "incident": true,
+        "swedenRelevant": false,
+        "cve": null
+      }
+    },
+    {
+      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-12-01T06:20:22.000Z",
+      "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+      "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, whic…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-125812"
+      }
+    },
+    {
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "source": "BleepingComputer",
+      "region": "INT",
+      "date": "2026-11-30T20:18:59.000Z",
+      "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+      "flags": {
+        "activelyExploited": false,
+        "critical": false,
+        "incident": true,
+        "swedenRelevant": false,
+        "cve": null
+      }
+    },
+    {
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-11-30T16:02:56.000Z",
+      "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesda…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": false,
+        "incident": true,
+        "swedenRelevant": false,
+        "cve": null
+      }
+    },
+    {
+      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-11-30T12:23:02.000Z",
+      "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": null
+      }
+    },
+    {
+      "title": "NCSC – CERT-SE veckobrev v.48",
+      "source": "CERT-SE",
+      "region": "SE",
+      "date": "2026-11-27T10:00:00.000Z",
+      "link": "https://www.cert.se/2026/11/ncsc-cert-se-veckobrev-v48.html",
+      "summary": "<p>I veckans brev riktar vi särskild uppmärksamhet mot utvecklingen av AI-assisterade cyberangrepp och hur organisationer kan stärka sitt skydd mot dessa. Hotaktörers användning av AI möjliggör snabbare och mer effektiva angrepp, vilket ytterligare understryker vikten av ett sys…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": true,
+        "cve": null
+      }
+    },
+    {
+      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-11-27T09:29:30.000Z",
+      "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
+      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloade…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": false,
+        "incident": true,
+        "swedenRelevant": false,
+        "cve": null
+      }
+    },
+    {
+      "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-11-26T10:57:25.000Z",
+      "link": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
+      "summary": "Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not accessed. \"While we t…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": false,
+        "incident": true,
+        "swedenRelevant": false,
+        "cve": null
+      }
+    },
+    {
+      "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-11-25T12:48:54.000Z",
+      "link": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
+      "summary": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr. The vulnerabilities in question are CVE-2026-120705 and CVE-2026-129243, details of which are below - CVE-2026-120705 (CVSS score: 8.6) - An arbitrary file read vulnerabi…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-120705"
       }
     }
   ],
@@ -408,7 +408,7 @@
       "name": "CISA KEV",
       "region": "INT",
       "ok": true,
-      "count": 15
+      "count": 5
     },
     {
       "name": "CISA",
