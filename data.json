@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-04T14:41:24.661Z",
-  "next_update": "2026-12-04T15:07:00.000Z",
+  "updated": "2026-12-04T22:27:03.224Z",
+  "next_update": "2026-12-04T22:37:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
-  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 6 aktivt utnyttjade sårbarheter, 14 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
-  "score": 84,
+  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 9 aktivt utnyttjade sårbarheter, 14 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
+  "score": 88,
   "indicators": {
     "total_signals": 24,
-    "sweden_relevant": 8,
+    "sweden_relevant": 5,
     "sweden_acute": 3,
-    "actively_exploited": 6,
+    "actively_exploited": 9,
     "critical": 9,
     "authority_alerts": 14,
-    "kev_recent": 3
+    "kev_recent": 6
   },
   "anomaly": {
     "active": false,
     "baseline": 92,
-    "delta": -8
+    "delta": -4
   },
   "level_since": "2026-10-31T05:28:20.950Z",
   "de_escalation": null,
@@ -67,6 +67,51 @@
         "incident": true,
         "swedenRelevant": true,
         "cve": null
+      }
+    },
+    {
+      "title": "CVE-2026-139934: Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-04T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+      "summary": "Microsoft Azure API Management (APIM) – Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative o…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-139934"
+      }
+    },
+    {
+      "title": "CVE-2026-80325: Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-04T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+      "summary": "Ping Identity PingIDM – Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unautho…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-80325"
+      }
+    },
+    {
+      "title": "CVE-2026-80326: Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-04T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+      "summary": "Ping Identity PingIDM – Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain un…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-80326"
       }
     },
     {
@@ -190,6 +235,36 @@
       }
     },
     {
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "source": "BleepingComputer",
+      "region": "INT",
+      "date": "2026-12-04T21:56:42.000Z",
+      "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+      "flags": {
+        "activelyExploited": false,
+        "critical": false,
+        "incident": true,
+        "swedenRelevant": false,
+        "cve": null
+      }
+    },
+    {
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "source": "BleepingComputer",
+      "region": "INT",
+      "date": "2026-12-04T19:18:19.000Z",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-136858"
+      }
+    },
+    {
       "title": "NCSC – CERT-SE veckobrev v.49",
       "source": "CERT-SE",
       "region": "SE",
@@ -308,81 +383,6 @@
         "swedenRelevant": false,
         "cve": "CVE-2026-125812"
       }
-    },
-    {
-      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-11-30T16:02:56.000Z",
-      "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-      "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesda…",
-      "flags": {
-        "activelyExploited": false,
-        "critical": false,
-        "incident": true,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
-      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-11-30T12:23:02.000Z",
-      "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-      "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed…",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
-      "title": "NCSC – CERT-SE veckobrev v.48",
-      "source": "CERT-SE",
-      "region": "SE",
-      "date": "2026-11-27T10:00:00.000Z",
-      "link": "https://www.cert.se/2026/11/ncsc-cert-se-veckobrev-v48.html",
-      "summary": "<p>I veckans brev riktar vi särskild uppmärksamhet mot utvecklingen av AI-assisterade cyberangrepp och hur organisationer kan stärka sitt skydd mot dessa. Hotaktörers användning av AI möjliggör snabbare och mer effektiva angrepp, vilket ytterligare understryker vikten av ett sys…",
-      "flags": {
-        "activelyExploited": false,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": true,
-        "cve": null
-      }
-    },
-    {
-      "title": "Civil-militär samverkan i fokus under Natoövning Steadfast Duel",
-      "source": "MCF",
-      "region": "SE",
-      "date": "2026-11-25T07:00:30.000Z",
-      "link": "https://www.mcf.se/sv/aktuellt/nyheter/2026/november/civil-militar-samverkan-i-fokus-under-natoovning-steadfast-duel/",
-      "summary": "I oktober genomfördes Steadfast Duel, Natos främsta operativa ledningsövning, som prövade förmågan att agera vid höjd beredskap och väpnat angrepp. Den genomfördes samtidigt i flera Natoländer.",
-      "flags": {
-        "activelyExploited": false,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": true,
-        "cve": null
-      }
-    },
-    {
-      "title": "Facit för CERT-SE CTF 2026",
-      "source": "CERT-SE",
-      "region": "SE",
-      "date": "2026-11-24T14:00:00.000Z",
-      "link": "https://www.cert.se/2026/11/facit-for-cert-se-ctf-2026.html",
-      "summary": "<p>Vi på CERT-SE vill tacka alla som deltog i årets CERT-SE CTF-utmaning. Rättning av inskickade svar sker successivt, och utskick av ett exklusivt klistermärke till de som har alla rätt kommer att hanteras inom en snar framtid.</p>",
-      "flags": {
-        "activelyExploited": false,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": true,
-        "cve": null
-      }
     }
   ],
   "sources_health": [
@@ -408,7 +408,7 @@
       "name": "CISA KEV",
       "region": "INT",
       "ok": true,
-      "count": 3
+      "count": 6
     },
     {
       "name": "CISA",
