@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-03T04:51:11.052Z",
-  "next_update": "2026-12-03T05:07:00.000Z",
+  "updated": "2026-12-04T05:51:58.105Z",
+  "next_update": "2026-12-04T06:07:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
-  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 8 aktivt utnyttjade sårbarheter, 12 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
-  "score": 87,
+  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 5 aktivt utnyttjade sårbarheter, 14 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
+  "score": 84,
   "indicators": {
     "total_signals": 24,
-    "sweden_relevant": 4,
+    "sweden_relevant": 8,
     "sweden_acute": 3,
-    "actively_exploited": 8,
+    "actively_exploited": 5,
     "critical": 10,
-    "authority_alerts": 12,
-    "kev_recent": 5
+    "authority_alerts": 14,
+    "kev_recent": 3
   },
   "anomaly": {
     "active": false,
     "baseline": 93,
-    "delta": -6
+    "delta": -9
   },
   "level_since": "2026-10-31T05:28:20.950Z",
   "de_escalation": null,
@@ -85,6 +85,21 @@
       }
     },
     {
+      "title": "CVE-2026-87887: Acronis Acronis Backup Incorrect Authorization Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-03T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+      "summary": "Acronis Acronis Backup – Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-87887"
+      }
+    },
+    {
       "title": "CVE-2026-125160: TYPO3 CMS Information Disclosure Vulnerability",
       "source": "CISA KEV",
       "region": "INT",
@@ -115,51 +130,6 @@
       }
     },
     {
-      "title": "CVE-2026-120705: OSGeo GeoServer XML Injection Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-11-27T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
-      "summary": "OSGeo GeoServer – OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-120705"
-      }
-    },
-    {
-      "title": "CVE-2026-129243: OSGeo GeoServer Incorrect Authorization Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-11-27T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
-      "summary": "OSGeo GeoServer – GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerabi…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-129243"
-      }
-    },
-    {
-      "title": "CVE-2026-136716: Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-11-27T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
-      "summary": "Drupal Core – Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-136716"
-      }
-    },
-    {
       "title": "Exploitation of vulnerabilities affecting Citrix NetScaler ADC and Citrix NetScaler Gateway",
       "source": "NCSC-UK",
       "region": "INT",
@@ -172,21 +142,6 @@
         "incident": false,
         "swedenRelevant": false,
         "cve": null
-      }
-    },
-    {
-      "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-11-26T07:02:34.000Z",
-      "link": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-      "summary": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: 9.8), has been described as a case of improper checking for unusual or exceptional conditions.…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-136716"
       }
     },
     {
@@ -217,6 +172,51 @@
         "incident": false,
         "swedenRelevant": false,
         "cve": null
+      }
+    },
+    {
+      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+      "source": "BleepingComputer",
+      "region": "INT",
+      "date": "2026-12-03T21:04:26.000Z",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+      "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": null
+      }
+    },
+    {
+      "title": "Uppdatering från NCSC gällande kvantsäker kryptografi",
+      "source": "CERT-SE",
+      "region": "SE",
+      "date": "2026-12-03T15:29:00.000Z",
+      "link": "https://www.cert.se/2026/12/uppdatering-fran-ncsc-gallande-kvantsakerkryptografi.html",
+      "summary": "<p>Behovet av prioritering gällande övergången till kvantsäker kryptografi har ökat. USA:s underrättelsetjänst NSA och flera stora techbolag har varnat för risken att känslig information kan komma att exponeras om övergången fördröjs.</p>",
+      "flags": {
+        "activelyExploited": false,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": true,
+        "cve": null
+      }
+    },
+    {
+      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-12-03T09:33:45.000Z",
+      "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-137330"
       }
     },
     {
@@ -340,47 +340,47 @@
       }
     },
     {
-      "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-11-26T10:57:25.000Z",
-      "link": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-      "summary": "Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not accessed. \"While we t…",
+      "title": "Civil-militär samverkan i fokus under Natoövning Steadfast Duel",
+      "source": "MCF",
+      "region": "SE",
+      "date": "2026-11-25T07:00:30.000Z",
+      "link": "https://www.mcf.se/sv/aktuellt/nyheter/2026/november/civil-militar-samverkan-i-fokus-under-natoovning-steadfast-duel/",
+      "summary": "I oktober genomfördes Steadfast Duel, Natos främsta operativa ledningsövning, som prövade förmågan att agera vid höjd beredskap och väpnat angrepp. Den genomfördes samtidigt i flera Natoländer.",
       "flags": {
         "activelyExploited": false,
         "critical": false,
-        "incident": true,
-        "swedenRelevant": false,
+        "incident": false,
+        "swedenRelevant": true,
         "cve": null
       }
     },
     {
-      "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-11-25T12:48:54.000Z",
-      "link": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-      "summary": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr. The vulnerabilities in question are CVE-2026-120705 and CVE-2026-129243, details of which are below - CVE-2026-120705 (CVSS score: 8.6) - An arbitrary file read vulnerabi…",
+      "title": "Facit för CERT-SE CTF 2026",
+      "source": "CERT-SE",
+      "region": "SE",
+      "date": "2026-11-24T14:00:00.000Z",
+      "link": "https://www.cert.se/2026/11/facit-for-cert-se-ctf-2026.html",
+      "summary": "<p>Vi på CERT-SE vill tacka alla som deltog i årets CERT-SE CTF-utmaning. Rättning av inskickade svar sker successivt, och utskick av ett exklusivt klistermärke till de som har alla rätt kommer att hanteras inom en snar framtid.</p>",
       "flags": {
         "activelyExploited": false,
-        "critical": true,
+        "critical": false,
         "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-120705"
+        "swedenRelevant": true,
+        "cve": null
       }
     },
     {
-      "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-11-25T11:23:26.000Z",
-      "link": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by November 27, 2026. The vulnerability, tracked as CVE-2026-132…",
+      "title": "NCSC – CERT-SE veckobrev v.47",
+      "source": "CERT-SE",
+      "region": "SE",
+      "date": "2026-11-20T13:30:00.000Z",
+      "link": "https://www.cert.se/2026/11/ncsc-cert-se-veckobrev-v47.html",
+      "summary": "<p>På måndag är det dags för konferensen Svensk cyber 2026 där årets tema är ”Förmåga att agera i en föränderlig tid”. Den 23 november samlas ledare, experter och forskare från myndigheter, näringsliv och akademi för en gemensam kraftsamling kring cybersäkerhet, motståndskraft o…",
       "flags": {
         "activelyExploited": false,
-        "critical": true,
+        "critical": false,
         "incident": false,
-        "swedenRelevant": false,
+        "swedenRelevant": true,
         "cve": null
       }
     }
@@ -408,7 +408,7 @@
       "name": "CISA KEV",
       "region": "INT",
       "ok": true,
-      "count": 5
+      "count": 3
     },
     {
       "name": "CISA",
