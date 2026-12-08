@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-07T11:26:22.290Z",
-  "next_update": "2026-12-07T11:37:00.000Z",
+  "updated": "2026-12-08T00:45:03.873Z",
+  "next_update": "2026-12-08T01:07:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
-  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 8 aktivt utnyttjade sårbarheter, 14 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
-  "score": 86,
+  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 9 aktivt utnyttjade sårbarheter, 15 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
+  "score": 87,
   "indicators": {
     "total_signals": 24,
     "sweden_relevant": 7,
     "sweden_acute": 3,
-    "actively_exploited": 8,
+    "actively_exploited": 9,
     "critical": 8,
-    "authority_alerts": 14,
-    "kev_recent": 4
+    "authority_alerts": 15,
+    "kev_recent": 5
   },
   "anomaly": {
     "active": false,
-    "baseline": 92,
-    "delta": -6
+    "baseline": 91,
+    "delta": -4
   },
   "level_since": "2026-10-31T05:28:20.950Z",
   "de_escalation": null,
@@ -67,6 +67,21 @@
         "incident": true,
         "swedenRelevant": true,
         "cve": null
+      }
+    },
+    {
+      "title": "CVE-2026-145693: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-07T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+      "summary": "Microsoft Exchange Server – Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attac…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-145693"
       }
     },
     {
@@ -145,18 +160,18 @@
       }
     },
     {
-      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-      "source": "BleepingComputer",
+      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "source": "The Hacker News",
       "region": "INT",
-      "date": "2026-12-07T09:34:17.000Z",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "date": "2026-12-07T16:12:42.000Z",
+      "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What…",
       "flags": {
         "activelyExploited": true,
         "critical": false,
         "incident": false,
         "swedenRelevant": false,
-        "cve": "CVE-2026-139934"
+        "cve": null
       }
     },
     {
@@ -190,21 +205,6 @@
       }
     },
     {
-      "title": "Siemens Industrial Software Products",
-      "source": "CISA",
-      "region": "INT",
-      "date": "2026-11-17T12:00:00.000Z",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-321-04.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Bro…",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
       "title": "Siemens Industrial Automation Software Products",
       "source": "CISA",
       "region": "INT",
@@ -220,33 +220,48 @@
       }
     },
     {
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "source": "BleepingComputer",
+      "title": "Siemens Industrial Software Products",
+      "source": "CISA",
       "region": "INT",
-      "date": "2026-12-04T21:56:42.000Z",
-      "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
-      "flags": {
-        "activelyExploited": false,
-        "critical": false,
-        "incident": true,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "source": "BleepingComputer",
-      "region": "INT",
-      "date": "2026-12-04T19:18:19.000Z",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+      "date": "2026-11-17T12:00:00.000Z",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-321-04.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Bro…",
       "flags": {
         "activelyExploited": false,
         "critical": true,
         "incident": false,
         "swedenRelevant": false,
-        "cve": "CVE-2026-136858"
+        "cve": null
+      }
+    },
+    {
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-12-07T12:56:26.000Z",
+      "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating max…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-125690"
+      }
+    },
+    {
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "source": "BleepingComputer",
+      "region": "INT",
+      "date": "2026-12-07T12:21:42.000Z",
+      "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": null
       }
     },
     {
@@ -340,21 +355,6 @@
       }
     },
     {
-      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-12-01T06:20:22.000Z",
-      "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-      "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, whic…",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-125812"
-      }
-    },
-    {
       "title": "NCSC – CERT-SE veckobrev v.48",
       "source": "CERT-SE",
       "region": "SE",
@@ -408,7 +408,7 @@
       "name": "CISA KEV",
       "region": "INT",
       "ok": true,
-      "count": 4
+      "count": 5
     },
     {
       "name": "CISA",
