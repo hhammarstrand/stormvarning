@@ -1,29 +1,44 @@
 {
-  "updated": "2026-12-08T00:45:03.873Z",
-  "next_update": "2026-12-08T01:07:00.000Z",
+  "updated": "2026-12-08T11:49:00.225Z",
+  "next_update": "2026-12-08T12:07:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
-  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 9 aktivt utnyttjade sårbarheter, 15 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
-  "score": 87,
+  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 4 svensk-akuta signaler, 10 aktivt utnyttjade sårbarheter, 14 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
+  "score": 91,
   "indicators": {
     "total_signals": 24,
-    "sweden_relevant": 7,
-    "sweden_acute": 3,
-    "actively_exploited": 9,
-    "critical": 8,
-    "authority_alerts": 15,
+    "sweden_relevant": 6,
+    "sweden_acute": 4,
+    "actively_exploited": 10,
+    "critical": 9,
+    "authority_alerts": 14,
     "kev_recent": 5
   },
   "anomaly": {
     "active": false,
     "baseline": 91,
-    "delta": -4
+    "delta": 0
   },
   "level_since": "2026-10-31T05:28:20.950Z",
   "de_escalation": null,
   "down_streak": 0,
   "events": [
+    {
+      "title": "Kritisk sårbarhet i Microsoft Exchange",
+      "source": "CERT-SE",
+      "region": "SE",
+      "date": "2026-12-08T09:50:00.000Z",
+      "link": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-ms-exchange.html",
+      "summary": "<p>Microsoft har publicerat information om en kritisk sårbarhet i Microsoft Exchange. Sårbarheten har fått beteckningen CVE-2026-145693 och har en CVSS-klassning på 9.3. [1] CISA har lagt till sårbarheten i KEV-katalogen (Known Exploited Vulnerabilities catalog). [2]</p>",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": true,
+        "cve": "CVE-2026-145693"
+      }
+    },
     {
       "title": "AI-assisterade cyberangrepp och vikten av grundläggande cybersäkerhetsarbete",
       "source": "CERT-SE",
@@ -151,6 +166,21 @@
       "date": "2026-09-28T12:00:00.000Z",
       "link": "https://www.ncsc.gov.uk/news/exploitation-of-vulnerabilities-affecting-citrix-netscaler-adc-and-citrix-netscaler-gateway",
       "summary": "The NCSC is urging UK organisations to promptly mitigate vulnerabilities affecting Citrix NetScaler ADC and Gateway, two of which are being actively exploited.",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": null
+      }
+    },
+    {
+      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "source": "BleepingComputer",
+      "region": "INT",
+      "date": "2026-12-08T11:35:20.000Z",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
       "flags": {
         "activelyExploited": true,
         "critical": false,
@@ -351,36 +381,6 @@
         "critical": false,
         "incident": true,
         "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
-      "title": "NCSC – CERT-SE veckobrev v.48",
-      "source": "CERT-SE",
-      "region": "SE",
-      "date": "2026-11-27T10:00:00.000Z",
-      "link": "https://www.cert.se/2026/11/ncsc-cert-se-veckobrev-v48.html",
-      "summary": "<p>I veckans brev riktar vi särskild uppmärksamhet mot utvecklingen av AI-assisterade cyberangrepp och hur organisationer kan stärka sitt skydd mot dessa. Hotaktörers användning av AI möjliggör snabbare och mer effektiva angrepp, vilket ytterligare understryker vikten av ett sys…",
-      "flags": {
-        "activelyExploited": false,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": true,
-        "cve": null
-      }
-    },
-    {
-      "title": "Civil-militär samverkan i fokus under Natoövning Steadfast Duel",
-      "source": "MCF",
-      "region": "SE",
-      "date": "2026-11-25T07:00:30.000Z",
-      "link": "https://www.mcf.se/sv/aktuellt/nyheter/2026/november/civil-militar-samverkan-i-fokus-under-natoovning-steadfast-duel/",
-      "summary": "I oktober genomfördes Steadfast Duel, Natos främsta operativa ledningsövning, som prövade förmågan att agera vid höjd beredskap och väpnat angrepp. Den genomfördes samtidigt i flera Natoländer.",
-      "flags": {
-        "activelyExploited": false,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": true,
         "cve": null
       }
     }
