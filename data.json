@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-09T07:53:34.917Z",
-  "next_update": "2026-12-09T08:07:00.000Z",
+  "updated": "2026-12-09T23:22:27.072Z",
+  "next_update": "2026-12-09T23:37:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
-  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 4 svensk-akuta signaler, 11 aktivt utnyttjade sårbarheter, 13 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
-  "score": 91,
+  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 14 aktivt utnyttjade sårbarheter, 19 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
+  "score": 90,
   "indicators": {
     "total_signals": 24,
-    "sweden_relevant": 6,
-    "sweden_acute": 4,
-    "actively_exploited": 11,
-    "critical": 8,
-    "authority_alerts": 13,
-    "kev_recent": 5
+    "sweden_relevant": 5,
+    "sweden_acute": 3,
+    "actively_exploited": 14,
+    "critical": 5,
+    "authority_alerts": 19,
+    "kev_recent": 11
   },
   "anomaly": {
     "active": false,
     "baseline": 91,
-    "delta": 0
+    "delta": -1
   },
   "level_since": "2026-10-31T05:28:20.950Z",
   "de_escalation": null,
@@ -55,21 +55,6 @@
       }
     },
     {
-      "title": "Kritisk sårbarhet i Apache Axis",
-      "source": "CERT-SE",
-      "region": "SE",
-      "date": "2026-11-19T12:00:00.000Z",
-      "link": "https://www.cert.se/2026/11/kritisk-sarbarhet-i-apache.html",
-      "summary": "<p>Apache har publicerat säkerhetsuppdateringar gällande en kritisk sårbarhet i det öppna källkodsramverket Apache Axis. [1]</p>",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": true,
-        "cve": null
-      }
-    },
-    {
       "title": "Lärdomar från Polen: frontlinjen för hybridhot",
       "source": "MCF",
       "region": "SE",
@@ -82,6 +67,96 @@
         "incident": true,
         "swedenRelevant": true,
         "cve": null
+      }
+    },
+    {
+      "title": "CVE-2026-23871: Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-09T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+      "summary": "Meta Platforms WhatsApp – Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply messag…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-23871"
+      }
+    },
+    {
+      "title": "CVE-2026-52910: Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-09T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+      "summary": "Linux Kernel – Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with lo…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-52910"
+      }
+    },
+    {
+      "title": "CVE-2026-142748: Microsoft .NET Framework Code Injection Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-09T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+      "summary": "Microsoft .NET Framework – Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected applicatio…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-142748"
+      }
+    },
+    {
+      "title": "CVE-2026-145717: F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-09T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+      "summary": "F5 BIG-IP APM – F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can se…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-145717"
+      }
+    },
+    {
+      "title": "CVE-2026-144435: F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-09T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+      "summary": "F5 AI Guardrails and Red Team – F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative acces…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-144435"
+      }
+    },
+    {
+      "title": "CVE-2026-131530: Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-09T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+      "summary": "Cisco Secure Email Gateway – Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a cr…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-131530"
       }
     },
     {
@@ -175,33 +250,18 @@
       }
     },
     {
-      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-      "source": "BleepingComputer",
+      "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+      "source": "NCSC-UK",
       "region": "INT",
-      "date": "2026-12-08T19:03:53.000Z",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-      "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
+      "date": "2026-12-09T12:00:00.000Z",
+      "link": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+      "summary": "The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.",
       "flags": {
-        "activelyExploited": true,
-        "critical": false,
+        "activelyExploited": false,
+        "critical": true,
         "incident": false,
         "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
-      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-      "source": "BleepingComputer",
-      "region": "INT",
-      "date": "2026-12-08T15:01:11.000Z",
-      "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-      "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected syste…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
+        "cve": "CVE-2026-142748"
       }
     },
     {
@@ -214,21 +274,6 @@
       "flags": {
         "activelyExploited": false,
         "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
-      "title": "CISA orders feds to mitigate exploited Exchange zero-day by Thursday",
-      "source": "BleepingComputer",
-      "region": "INT",
-      "date": "2026-12-08T11:35:20.000Z",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
         "incident": false,
         "swedenRelevant": false,
         "cve": null
@@ -265,57 +310,42 @@
       }
     },
     {
-      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-12-09T07:04:21.000Z",
-      "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-      "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's…",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
-      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-12-09T06:42:54.000Z",
-      "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-      "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-14274…",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-14274"
-      }
-    },
-    {
-      "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-12-09T06:22:09.000Z",
-      "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-      "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service M…",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
-      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
       "source": "BleepingComputer",
       "region": "INT",
-      "date": "2026-12-08T20:55:48.000Z",
-      "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-      "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+      "date": "2026-12-09T15:52:58.000Z",
+      "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-145705"
+      }
+    },
+    {
+      "title": "MISP-SE öppnar dörrarna för privat sektor",
+      "source": "CERT-SE",
+      "region": "SE",
+      "date": "2026-12-09T14:15:00.000Z",
+      "link": "https://www.cert.se/2026/12/misp-oppnar-for-privat-sektor.html",
+      "summary": "<p>Svensk cybersäkerhet blir starkare när fler aktörer samarbetar. Nu tar MISP-SE nästa steg och välkomnar organisationer från den privata sektorn att bli en del av Sveriges nationella plattform för delning av cyberhot.</p>",
+      "flags": {
+        "activelyExploited": false,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": true,
+        "cve": null
+      }
+    },
+    {
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-12-09T11:07:42.000Z",
+      "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers…",
       "flags": {
         "activelyExploited": false,
         "critical": false,
@@ -325,63 +355,33 @@
       }
     },
     {
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "source": "The Hacker News",
+      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+      "source": "BleepingComputer",
       "region": "INT",
-      "date": "2026-12-07T12:56:26.000Z",
-      "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating max…",
+      "date": "2026-12-09T10:50:25.000Z",
+      "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+      "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
       "flags": {
         "activelyExploited": false,
         "critical": true,
         "incident": false,
         "swedenRelevant": false,
-        "cve": "CVE-2026-125690"
+        "cve": null
       }
     },
     {
-      "title": "NCSC – CERT-SE veckobrev v.49",
+      "title": "Patchtisdag december 2026",
       "source": "CERT-SE",
       "region": "SE",
-      "date": "2026-12-04T10:10:00.000Z",
-      "link": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v49.html",
-      "summary": "<p>Den 3 december publicerade NCSC information om behovet av att öka takten i övergången till kvantsäker kryptografi.<br /> – Sverige är väl förberett för övergången till kvantsäker kryptografi och det finns en plan för vad verksamhetsutövare behöver göra. Nu måste verksamheter…",
+      "date": "2026-12-09T09:10:00.000Z",
+      "link": "https://www.cert.se/2026/12/patchtisdag-december-2026.html",
+      "summary": "<p>Flera leverantörer har släppt sina månatliga säkerhetsuppdateringar för december.</p>",
       "flags": {
         "activelyExploited": false,
         "critical": false,
         "incident": false,
         "swedenRelevant": true,
         "cve": null
-      }
-    },
-    {
-      "title": "Uppdatering från NCSC gällande kvantsäker kryptografi",
-      "source": "CERT-SE",
-      "region": "SE",
-      "date": "2026-12-03T15:29:00.000Z",
-      "link": "https://www.cert.se/2026/12/uppdatering-fran-ncsc-gallande-kvantsakerkryptografi.html",
-      "summary": "<p>Behovet av prioritering gällande övergången till kvantsäker kryptografi har ökat. USA:s underrättelsetjänst NSA och flera stora techbolag har varnat för risken att känslig information kan komma att exponeras om övergången fördröjs.</p>",
-      "flags": {
-        "activelyExploited": false,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": true,
-        "cve": null
-      }
-    },
-    {
-      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-12-03T09:33:45.000Z",
-      "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-      "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and…",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-137330"
       }
     }
   ],
@@ -408,7 +408,7 @@
       "name": "CISA KEV",
       "region": "INT",
       "ok": true,
-      "count": 5
+      "count": 11
     },
     {
       "name": "CISA",
