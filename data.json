@@ -1,29 +1,44 @@
 {
-  "updated": "2026-12-10T11:31:23.297Z",
-  "next_update": "2026-12-10T11:37:00.000Z",
+  "updated": "2026-12-11T04:42:20.128Z",
+  "next_update": "2026-12-11T05:07:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
-  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 15 aktivt utnyttjade sårbarheter, 17 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
-  "score": 91,
+  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 4 svensk-akuta signaler, 17 aktivt utnyttjade sårbarheter, 19 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
+  "score": 94,
   "indicators": {
     "total_signals": 24,
     "sweden_relevant": 4,
-    "sweden_acute": 3,
-    "actively_exploited": 15,
-    "critical": 7,
-    "authority_alerts": 17,
-    "kev_recent": 10
+    "sweden_acute": 4,
+    "actively_exploited": 17,
+    "critical": 6,
+    "authority_alerts": 19,
+    "kev_recent": 11
   },
   "anomaly": {
     "active": false,
     "baseline": 91,
-    "delta": 0
+    "delta": 3
   },
   "level_since": "2026-10-31T05:28:20.950Z",
   "de_escalation": null,
   "down_streak": 0,
   "events": [
+    {
+      "title": "Kritisk sårbarhet i F5 BIG-IP APM",
+      "source": "CERT-SE",
+      "region": "SE",
+      "date": "2026-12-10T12:45:00.000Z",
+      "link": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-f5.html",
+      "summary": "<p>F5 har publicerat information om en kritisk sårbarhet i F5 BIG-IP Access Policy Manager (APM). [1] Sårbarheten har fått beteckningen CVE-2026-145717 och har fått en CVSS-klassning på 9.8.</p>",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": true,
+        "cve": "CVE-2026-145717"
+      }
+    },
     {
       "title": "Kritisk sårbarhet i Microsoft Exchange",
       "source": "CERT-SE",
@@ -82,6 +97,66 @@
         "incident": false,
         "swedenRelevant": false,
         "cve": "CVE-2026-144435"
+      }
+    },
+    {
+      "title": "CVE-2026-136858: JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-10T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+      "summary": "JetBrains TeamCity – JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitati…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-136858"
+      }
+    },
+    {
+      "title": "CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-10T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+      "summary": "Fortinet FortiAnalyzer and FortiManager – Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-147577"
+      }
+    },
+    {
+      "title": "CVE-2026-0342: Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-10T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+      "summary": "Palo Alto Networks PAN-OS – Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized reques…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-0342"
+      }
+    },
+    {
+      "title": "CVE-2026-105519: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-10T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+      "summary": "Microsoft Windows – Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-105519"
       }
     },
     {
@@ -190,51 +265,6 @@
       }
     },
     {
-      "title": "CVE-2026-139934: Microsoft Azure API Management Incorrect Authorization Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-12-04T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
-      "summary": "Microsoft Azure API Management (APIM) – Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative o…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-139934"
-      }
-    },
-    {
-      "title": "CVE-2026-80325: Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-12-04T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
-      "summary": "Ping Identity PingIDM – Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unautho…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-80325"
-      }
-    },
-    {
-      "title": "CVE-2026-80326: Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-12-04T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
-      "summary": "Ping Identity PingIDM – Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain un…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-80326"
-      }
-    },
-    {
       "title": "Exploitation of vulnerabilities affecting Citrix NetScaler ADC and Citrix NetScaler Gateway",
       "source": "NCSC-UK",
       "region": "INT",
@@ -247,6 +277,36 @@
         "incident": false,
         "swedenRelevant": false,
         "cve": null
+      }
+    },
+    {
+      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "source": "BleepingComputer",
+      "region": "INT",
+      "date": "2026-12-10T20:18:19.000Z",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+      "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": null
+      }
+    },
+    {
+      "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+      "source": "CISA",
+      "region": "INT",
+      "date": "2026-12-10T12:00:00.000Z",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+      "summary": "<h2><strong>Purpose</strong></h2> <p>CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-142748\" target=\"_blank\">CVE-20…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-142748"
       }
     },
     {
@@ -285,7 +345,7 @@
       "region": "INT",
       "date": "2026-12-08T12:00:00.000Z",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-05-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the…",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-05.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the ha…",
       "flags": {
         "activelyExploited": false,
         "critical": true,
@@ -323,66 +383,6 @@
         "swedenRelevant": false,
         "cve": "CVE-2026-145693"
       }
-    },
-    {
-      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-12-10T07:27:01.000Z",
-      "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-      "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a clien…",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
-      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-12-10T06:41:22.000Z",
-      "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-      "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global ho…",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
-      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-      "source": "BleepingComputer",
-      "region": "INT",
-      "date": "2026-12-09T15:52:58.000Z",
-      "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-      "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-145705"
-      }
-    },
-    {
-      "title": "MISP-SE öppnar dörrarna för privat sektor",
-      "source": "CERT-SE",
-      "region": "SE",
-      "date": "2026-12-09T14:15:00.000Z",
-      "link": "https://www.cert.se/2026/12/misp-oppnar-for-privat-sektor.html",
-      "summary": "<p>Svensk cybersäkerhet blir starkare när fler aktörer samarbetar. Nu tar MISP-SE nästa steg och välkomnar organisationer från den privata sektorn att bli en del av Sveriges nationella plattform för delning av cyberhot.</p>",
-      "flags": {
-        "activelyExploited": false,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": true,
-        "cve": null
-      }
     }
   ],
   "sources_health": [
@@ -408,7 +408,7 @@
       "name": "CISA KEV",
       "region": "INT",
       "ok": true,
-      "count": 10
+      "count": 11
     },
     {
       "name": "CISA",
