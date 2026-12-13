@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-12T11:49:04.649Z",
-  "next_update": "2026-12-12T12:07:00.000Z",
+  "updated": "2026-12-13T04:17:55.338Z",
+  "next_update": "2026-12-13T04:37:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
-  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 4 svensk-akuta signaler, 18 aktivt utnyttjade sårbarheter, 19 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
+  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 4 svensk-akuta signaler, 17 aktivt utnyttjade sårbarheter, 20 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
   "score": 95,
   "indicators": {
     "total_signals": 24,
     "sweden_relevant": 4,
     "sweden_acute": 4,
-    "actively_exploited": 18,
-    "critical": 7,
-    "authority_alerts": 19,
+    "actively_exploited": 17,
+    "critical": 8,
+    "authority_alerts": 20,
     "kev_recent": 12
   },
   "anomaly": {
@@ -340,21 +340,6 @@
       }
     },
     {
-      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "source": "BleepingComputer",
-      "region": "INT",
-      "date": "2026-12-10T20:18:19.000Z",
-      "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-      "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
       "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
       "source": "CISA",
       "region": "INT",
@@ -382,6 +367,21 @@
         "incident": false,
         "swedenRelevant": false,
         "cve": "CVE-2026-142748"
+      }
+    },
+    {
+      "title": "Siemens Desigo CC, Siveillance Control",
+      "source": "CISA",
+      "region": "INT",
+      "date": "2026-12-08T12:00:00.000Z",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-05.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the ha…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": null
       }
     }
   ],
