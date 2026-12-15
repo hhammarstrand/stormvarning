@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-14T08:43:59.456Z",
-  "next_update": "2026-12-14T09:07:00.000Z",
+  "updated": "2026-12-15T06:31:15.961Z",
+  "next_update": "2026-12-15T06:37:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
-  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 4 svensk-akuta signaler, 17 aktivt utnyttjade sårbarheter, 19 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
+  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 4 svensk-akuta signaler, 18 aktivt utnyttjade sårbarheter, 18 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
   "score": 95,
   "indicators": {
     "total_signals": 24,
     "sweden_relevant": 4,
     "sweden_acute": 4,
-    "actively_exploited": 17,
-    "critical": 8,
-    "authority_alerts": 19,
+    "actively_exploited": 18,
+    "critical": 7,
+    "authority_alerts": 18,
     "kev_recent": 11
   },
   "anomaly": {
@@ -295,12 +295,12 @@
       }
     },
     {
-      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
       "source": "The Hacker News",
       "region": "INT",
-      "date": "2026-12-14T07:48:35.000Z",
-      "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-      "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and…",
+      "date": "2026-12-14T15:37:39.000Z",
+      "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+      "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some ha…",
       "flags": {
         "activelyExploited": true,
         "critical": false,
@@ -310,12 +310,27 @@
       }
     },
     {
-      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-      "source": "BleepingComputer",
+      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "source": "The Hacker News",
       "region": "INT",
-      "date": "2026-12-11T09:34:17.000Z",
-      "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-      "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+      "date": "2026-12-14T13:16:33.000Z",
+      "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confi…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": null
+      }
+    },
+    {
+      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-12-14T07:48:35.000Z",
+      "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+      "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and…",
       "flags": {
         "activelyExploited": true,
         "critical": false,
@@ -345,13 +360,13 @@
       "region": "INT",
       "date": "2026-12-10T12:00:00.000Z",
       "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-      "summary": "<p><strong>Update December 11, 2026</strong>:</p> <p><em>CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026.</em></p> <h2><strong>Purpose</strong></h2> <p>CISA strongly urges organ…",
+      "summary": "<p><strong>Update December 14, 2026:</strong></p> <p><em>CISA has updated this Alert to include new guidance from Microsoft on the exploitation of these vulnerabilities and steps to take if compromised.&nbsp;</em></p> <p><strong>Update December 11, 2026</strong>:</p> <p><em>CISA…",
       "flags": {
         "activelyExploited": false,
         "critical": true,
         "incident": false,
         "swedenRelevant": false,
-        "cve": "CVE-2026-105519"
+        "cve": null
       }
     },
     {
@@ -367,21 +382,6 @@
         "incident": false,
         "swedenRelevant": false,
         "cve": "CVE-2026-142748"
-      }
-    },
-    {
-      "title": "Siemens Desigo CC, Siveillance Control",
-      "source": "CISA",
-      "region": "INT",
-      "date": "2026-12-08T12:00:00.000Z",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-05.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the ha…",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
       }
     }
   ],
