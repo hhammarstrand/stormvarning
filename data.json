@@ -1,29 +1,44 @@
 {
-  "updated": "2026-12-16T14:12:29.333Z",
-  "next_update": "2026-12-16T14:37:00.000Z",
+  "updated": "2026-12-16T22:19:14.463Z",
+  "next_update": "2026-12-16T22:37:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
-  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 4 svensk-akuta signaler, 13 aktivt utnyttjade sårbarheter, 17 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
-  "score": 93,
+  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 4 svensk-akuta signaler, 21 aktivt utnyttjade sårbarheter, 21 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
+  "score": 96,
   "indicators": {
     "total_signals": 24,
     "sweden_relevant": 4,
     "sweden_acute": 4,
-    "actively_exploited": 13,
-    "critical": 10,
-    "authority_alerts": 17,
-    "kev_recent": 7
+    "actively_exploited": 21,
+    "critical": 6,
+    "authority_alerts": 21,
+    "kev_recent": 17
   },
   "anomaly": {
     "active": false,
     "baseline": 91,
-    "delta": 2
+    "delta": 5
   },
   "level_since": "2026-10-31T05:28:20.950Z",
   "de_escalation": null,
   "down_streak": 0,
   "events": [
+    {
+      "title": "Vägledning för att hantera aktuella sårbarheter i Microsoft-produkter",
+      "source": "CERT-SE",
+      "region": "SE",
+      "date": "2026-12-16T15:20:00.000Z",
+      "link": "https://www.cert.se/2026/12/vagledning-for-att-hantera-aktuella-sarbarheter-i-Microsoft-produkter.html",
+      "summary": "<p>Microsoft kommunicerade i början av december säkerhetsuppdateringar för tre nya sårbarheter som utnyttjas aktivt: CVE-2026-142748, CVE-2026-145705 och CVE-2026-105519.</p>",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": true,
+        "cve": "CVE-2026-142748"
+      }
+    },
     {
       "title": "Kritisk sårbarhet i FortiManager och FortiAnalyzer",
       "source": "CERT-SE",
@@ -55,21 +70,6 @@
       }
     },
     {
-      "title": "Kritisk sårbarhet i Microsoft Exchange",
-      "source": "CERT-SE",
-      "region": "SE",
-      "date": "2026-12-08T09:50:00.000Z",
-      "link": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-ms-exchange.html",
-      "summary": "<p>Microsoft har publicerat information om en kritisk sårbarhet i Microsoft Exchange. Sårbarheten har fått beteckningen CVE-2026-145693 och har en CVSS-klassning på 9.3. [1] CISA har lagt till sårbarheten i KEV-katalogen (Known Exploited Vulnerabilities catalog). [2]</p>",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": true,
-        "cve": "CVE-2026-145693"
-      }
-    },
-    {
       "title": "Lärdomar från Polen: frontlinjen för hybridhot",
       "source": "MCF",
       "region": "SE",
@@ -82,6 +82,51 @@
         "incident": true,
         "swedenRelevant": true,
         "cve": null
+      }
+    },
+    {
+      "title": "CVE-2026-58072: Veeam Service Provider Console Path Traversal Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-16T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+      "summary": "Veeam Service Provider Console – Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+      "flags": {
+        "activelyExploited": true,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-58072"
+      }
+    },
+    {
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "source": "BleepingComputer",
+      "region": "INT",
+      "date": "2026-12-16T19:04:36.000Z",
+      "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+      "flags": {
+        "activelyExploited": true,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": null
+      }
+    },
+    {
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-12-16T18:49:03.000Z",
+      "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-131524"
       }
     },
     {
@@ -100,288 +145,243 @@
       }
     },
     {
-      "title": "CVE-2026-142119: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "title": "CVE-2022-32793: Apple Multiple Products Out-of-Bounds Write Vulnerability",
       "source": "CISA KEV",
       "region": "INT",
-      "date": "2026-12-15T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
-      "summary": "ONLYOFFICE Workspace – ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attac…",
+      "date": "2026-12-16T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+      "summary": "Apple Multiple Products – Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
       "flags": {
         "activelyExploited": true,
         "critical": false,
         "incident": false,
         "swedenRelevant": false,
-        "cve": "CVE-2026-142119"
+        "cve": "CVE-2022-32793"
       }
     },
     {
-      "title": "CVE-2026-123903: Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "title": "CVE-2022-26771: Apple Multiple Products Out-of-Bounds Write Vulnerability",
       "source": "CISA KEV",
       "region": "INT",
-      "date": "2026-12-15T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-      "summary": "Broadcom VMware vCenter Server – Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorize…",
+      "date": "2026-12-16T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+      "summary": "Apple Multiple Products – Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
       "flags": {
         "activelyExploited": true,
         "critical": false,
         "incident": false,
         "swedenRelevant": false,
-        "cve": "CVE-2026-123903"
+        "cve": "CVE-2022-26771"
       }
     },
     {
-      "title": "CVE-2026-140097: Vite Improper Encoding or Escaping of Output Vulnerability",
+      "title": "CVE-2024-3157: Google Chromium Out-of-Bounds Write Vulnerability",
       "source": "CISA KEV",
       "region": "INT",
-      "date": "2026-12-11T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
-      "summary": "Vite Vite – Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+      "date": "2026-12-16T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+      "summary": "Google Chromium – Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect mul…",
       "flags": {
         "activelyExploited": true,
         "critical": false,
         "incident": false,
         "swedenRelevant": false,
-        "cve": "CVE-2026-140097"
+        "cve": "CVE-2024-3157"
       }
     },
     {
-      "title": "CVE-2026-136858: JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+      "title": "CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
       "source": "CISA KEV",
       "region": "INT",
-      "date": "2026-12-10T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
-      "summary": "JetBrains TeamCity – JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitati…",
+      "date": "2026-12-16T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+      "summary": "SAP NetWeaver AS ABAP and ABAP Platform – SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users,…",
       "flags": {
         "activelyExploited": true,
         "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-136858"
-      }
-    },
-    {
-      "title": "CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-12-10T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
-      "summary": "Fortinet FortiAnalyzer and FortiManager – Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-147577"
-      }
-    },
-    {
-      "title": "CVE-2026-0342: Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-12-10T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
-      "summary": "Palo Alto Networks PAN-OS – Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized reques…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-0342"
-      }
-    },
-    {
-      "title": "CVE-2026-105519: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-12-10T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
-      "summary": "Microsoft Windows – Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-105519"
-      }
-    },
-    {
-      "title": "Exploitation of vulnerabilities affecting Citrix NetScaler ADC and Citrix NetScaler Gateway",
-      "source": "NCSC-UK",
-      "region": "INT",
-      "date": "2026-09-28T12:00:00.000Z",
-      "link": "https://www.ncsc.gov.uk/news/exploitation-of-vulnerabilities-affecting-citrix-netscaler-adc-and-citrix-netscaler-gateway",
-      "summary": "The NCSC is urging UK organisations to promptly mitigate vulnerabilities affecting Citrix NetScaler ADC and Gateway, two of which are being actively exploited.",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
-      "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-      "source": "CISA",
-      "region": "INT",
-      "date": "2026-12-15T12:00:00.000Z",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-04.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project,…",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-127148"
-      }
-    },
-    {
-      "title": "Schneider Electric Google Brotli Decoder",
-      "source": "CISA",
-      "region": "INT",
-      "date": "2026-12-15T12:00:00.000Z",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-03.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2S…",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
-      "title": "Siemens Private Mendix Platform",
-      "source": "CISA",
-      "region": "INT",
-      "date": "2026-12-15T12:00:00.000Z",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-09.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the ha…",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
-      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-12-14T15:37:39.000Z",
-      "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-      "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some ha…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
-      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-12-14T13:16:33.000Z",
-      "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-      "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confi…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
-      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-12-14T07:48:35.000Z",
-      "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-      "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
-      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-12-11T09:19:37.000Z",
-      "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-      "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intellig…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
-      "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
-      "source": "CISA",
-      "region": "INT",
-      "date": "2026-12-10T12:00:00.000Z",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-      "summary": "<p><strong>Update December 14, 2026:</strong></p> <p><em>CISA has updated this Alert to include new guidance from Microsoft on the exploitation of these vulnerabilities and steps to take if compromised.&nbsp;</em></p> <p><strong>Update December 11, 2026</strong>:</p> <p><em>CISA…",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
-      "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
-      "source": "NCSC-UK",
-      "region": "INT",
-      "date": "2026-12-09T12:00:00.000Z",
-      "link": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
-      "summary": "The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-142748"
-      }
-    },
-    {
-      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-12-16T10:24:02.000Z",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-      "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication…",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
         "incident": false,
         "swedenRelevant": false,
         "cve": "CVE-2026-120017"
       }
     },
     {
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-      "source": "The Hacker News",
+      "title": "CVE-2025-29927: Vercel Next.js Improper Authorization Vulnerability",
+      "source": "CISA KEV",
       "region": "INT",
-      "date": "2026-12-15T16:22:43.000Z",
-      "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-      "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration…",
+      "date": "2026-12-16T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+      "summary": "Vercel Next.js – \"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
       "flags": {
-        "activelyExploited": false,
+        "activelyExploited": true,
         "critical": false,
-        "incident": true,
+        "incident": false,
         "swedenRelevant": false,
-        "cve": null
+        "cve": "CVE-2025-29927"
+      }
+    },
+    {
+      "title": "CVE-2026-86934: Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-16T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
+      "summary": "Claris FileMaker Server – Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-86934"
+      }
+    },
+    {
+      "title": "CVE-2026-58073: Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-16T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+      "summary": "Veeam Service Provider Console – Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-58073"
+      }
+    },
+    {
+      "title": "CVE-2026-41225: F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-16T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+      "summary": "F5 BIG-IP – F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-41225"
+      }
+    },
+    {
+      "title": "CVE-2025-54249: Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-16T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
+      "summary": "Adobe Experience Manager – Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2025-54249"
+      }
+    },
+    {
+      "title": "CVE-2025-4576: Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-16T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
+      "summary": "Liferay Portal and DXP – Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a u…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2025-4576"
+      }
+    },
+    {
+      "title": "CVE-2025-4123: Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-16T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
+      "summary": "Grafana Grafana – Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s brow…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2025-4123"
+      }
+    },
+    {
+      "title": "CVE-2025-4388: Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-16T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
+      "summary": "Liferay Portal and DXP – Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2025-4388"
+      }
+    },
+    {
+      "title": "CVE-2025-46337: ADOdb SQL Injection Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-16T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
+      "summary": "ADOdb ADOdb – ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2025-46337"
+      }
+    },
+    {
+      "title": "CVE-2024-38474: Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-16T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
+      "summary": "Apache HTTP Server – Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the sour…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2024-38474"
+      }
+    },
+    {
+      "title": "CVE-2024-25608: Liferay Portal and DXP Open Redirect Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-16T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
+      "summary": "Liferay Portal and DXP – Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2024-25608"
+      }
+    },
+    {
+      "title": "CVE-2024-37152: Argo Project Argo CD Improper Authentication Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-16T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
+      "summary": "Argo Project Argo CD – Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2024-37152"
       }
     }
   ],
@@ -408,7 +408,7 @@
       "name": "CISA KEV",
       "region": "INT",
       "ok": true,
-      "count": 7
+      "count": 29
     },
     {
       "name": "CISA",
