@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-15T06:31:15.961Z",
-  "next_update": "2026-12-15T06:37:00.000Z",
+  "updated": "2026-12-16T02:37:13.890Z",
+  "next_update": "2026-12-16T03:07:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
-  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 4 svensk-akuta signaler, 18 aktivt utnyttjade sårbarheter, 18 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
-  "score": 95,
+  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 4 svensk-akuta signaler, 14 aktivt utnyttjade sårbarheter, 17 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
+  "score": 94,
   "indicators": {
     "total_signals": 24,
     "sweden_relevant": 4,
     "sweden_acute": 4,
-    "actively_exploited": 18,
-    "critical": 7,
-    "authority_alerts": 18,
-    "kev_recent": 11
+    "actively_exploited": 14,
+    "critical": 10,
+    "authority_alerts": 17,
+    "kev_recent": 7
   },
   "anomaly": {
     "active": false,
     "baseline": 91,
-    "delta": 4
+    "delta": 3
   },
   "level_since": "2026-10-31T05:28:20.950Z",
   "de_escalation": null,
@@ -115,6 +115,36 @@
       }
     },
     {
+      "title": "CVE-2026-142119: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-15T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+      "summary": "ONLYOFFICE Workspace – ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attac…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-142119"
+      }
+    },
+    {
+      "title": "CVE-2026-123903: Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-15T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+      "summary": "Broadcom VMware vCenter Server – Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorize…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-123903"
+      }
+    },
+    {
       "title": "CVE-2026-140097: Vite Improper Encoding or Escaping of Output Vulnerability",
       "source": "CISA KEV",
       "region": "INT",
@@ -190,96 +220,6 @@
       }
     },
     {
-      "title": "CVE-2026-23871: Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-12-09T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
-      "summary": "Meta Platforms WhatsApp – Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply messag…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-23871"
-      }
-    },
-    {
-      "title": "CVE-2026-52910: Linux Kernel BPF Reuseport Race Condition Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-12-09T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
-      "summary": "Linux Kernel – Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with lo…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-52910"
-      }
-    },
-    {
-      "title": "CVE-2026-142748: Microsoft .NET Framework Code Injection Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-12-09T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
-      "summary": "Microsoft .NET Framework – Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected applicatio…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-142748"
-      }
-    },
-    {
-      "title": "CVE-2026-145717: F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-12-09T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
-      "summary": "F5 BIG-IP APM – F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can se…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-145717"
-      }
-    },
-    {
-      "title": "CVE-2026-144435: F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-12-09T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
-      "summary": "F5 AI Guardrails and Red Team – F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative acces…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-144435"
-      }
-    },
-    {
-      "title": "CVE-2026-131530: Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-12-09T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
-      "summary": "Cisco Secure Email Gateway – Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a cr…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-131530"
-      }
-    },
-    {
       "title": "Exploitation of vulnerabilities affecting Citrix NetScaler ADC and Citrix NetScaler Gateway",
       "source": "NCSC-UK",
       "region": "INT",
@@ -289,6 +229,51 @@
       "flags": {
         "activelyExploited": true,
         "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": null
+      }
+    },
+    {
+      "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+      "source": "CISA",
+      "region": "INT",
+      "date": "2026-12-15T12:00:00.000Z",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-04.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project,…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-127148"
+      }
+    },
+    {
+      "title": "Schneider Electric Google Brotli Decoder",
+      "source": "CISA",
+      "region": "INT",
+      "date": "2026-12-15T12:00:00.000Z",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-03.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2S…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": null
+      }
+    },
+    {
+      "title": "Siemens Private Mendix Platform",
+      "source": "CISA",
+      "region": "INT",
+      "date": "2026-12-15T12:00:00.000Z",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-09.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the ha…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
         "incident": false,
         "swedenRelevant": false,
         "cve": null
@@ -383,6 +368,21 @@
         "swedenRelevant": false,
         "cve": "CVE-2026-142748"
       }
+    },
+    {
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-12-15T16:22:43.000Z",
+      "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": false,
+        "incident": true,
+        "swedenRelevant": false,
+        "cve": null
+      }
     }
   ],
   "sources_health": [
@@ -408,7 +408,7 @@
       "name": "CISA KEV",
       "region": "INT",
       "ok": true,
-      "count": 11
+      "count": 7
     },
     {
       "name": "CISA",
