@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-16T02:37:13.890Z",
-  "next_update": "2026-12-16T03:07:00.000Z",
+  "updated": "2026-12-16T14:12:29.333Z",
+  "next_update": "2026-12-16T14:37:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
-  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 4 svensk-akuta signaler, 14 aktivt utnyttjade sårbarheter, 17 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
-  "score": 94,
+  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 4 svensk-akuta signaler, 13 aktivt utnyttjade sårbarheter, 17 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
+  "score": 93,
   "indicators": {
     "total_signals": 24,
     "sweden_relevant": 4,
     "sweden_acute": 4,
-    "actively_exploited": 14,
+    "actively_exploited": 13,
     "critical": 10,
     "authority_alerts": 17,
     "kev_recent": 7
@@ -18,7 +18,7 @@
   "anomaly": {
     "active": false,
     "baseline": 91,
-    "delta": 3
+    "delta": 2
   },
   "level_since": "2026-10-31T05:28:20.950Z",
   "de_escalation": null,
@@ -97,21 +97,6 @@
         "incident": false,
         "swedenRelevant": false,
         "cve": "CVE-2026-105519"
-      }
-    },
-    {
-      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-12-10T06:25:53.000Z",
-      "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-      "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Inter…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-144435"
       }
     },
     {
@@ -367,6 +352,21 @@
         "incident": false,
         "swedenRelevant": false,
         "cve": "CVE-2026-142748"
+      }
+    },
+    {
+      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-12-16T10:24:02.000Z",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+      "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-120017"
       }
     },
     {
