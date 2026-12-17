@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T22:19:14.463Z",
-  "next_update": "2026-12-16T22:37:00.000Z",
+  "updated": "2026-12-17T02:45:44.866Z",
+  "next_update": "2026-12-17T03:07:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
@@ -408,7 +408,7 @@
       "name": "CISA KEV",
       "region": "INT",
       "ok": true,
-      "count": 29
+      "count": 25
     },
     {
       "name": "CISA",
