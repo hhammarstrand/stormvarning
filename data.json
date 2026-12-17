@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T02:45:44.866Z",
-  "next_update": "2026-12-17T03:07:00.000Z",
+  "updated": "2026-12-17T09:39:04.804Z",
+  "next_update": "2026-12-17T10:07:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
@@ -100,6 +100,21 @@
       }
     },
     {
+      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-12-17T07:14:15.000Z",
+      "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+      "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed v…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": null
+      }
+    },
+    {
       "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
       "source": "BleepingComputer",
       "region": "INT",
@@ -127,21 +142,6 @@
         "incident": false,
         "swedenRelevant": false,
         "cve": "CVE-2026-131524"
-      }
-    },
-    {
-      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-12-11T05:03:54.000Z",
-      "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-      "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper re…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-105519"
       }
     },
     {
