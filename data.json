@@ -1,74 +1,29 @@
 {
-  "updated": "2026-12-17T16:28:45.343Z",
-  "next_update": "2026-12-17T16:37:00.000Z",
+  "updated": "2026-12-17T20:45:00.821Z",
+  "next_update": "2026-12-17T21:07:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
-  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 4 svensk-akuta signaler, 21 aktivt utnyttjade sårbarheter, 21 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
-  "score": 96,
+  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 1 svensk-akuta signaler, 23 aktivt utnyttjade sårbarheter, 22 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
+  "score": 89,
   "indicators": {
     "total_signals": 24,
-    "sweden_relevant": 4,
-    "sweden_acute": 4,
-    "actively_exploited": 21,
-    "critical": 6,
-    "authority_alerts": 21,
-    "kev_recent": 17
+    "sweden_relevant": 1,
+    "sweden_acute": 1,
+    "actively_exploited": 23,
+    "critical": 3,
+    "authority_alerts": 22,
+    "kev_recent": 21
   },
   "anomaly": {
     "active": false,
     "baseline": 91,
-    "delta": 5
+    "delta": -2
   },
   "level_since": "2026-10-31T05:28:20.950Z",
   "de_escalation": null,
   "down_streak": 0,
   "events": [
-    {
-      "title": "Vägledning för att hantera aktuella sårbarheter i Microsoft-produkter",
-      "source": "CERT-SE",
-      "region": "SE",
-      "date": "2026-12-16T15:20:00.000Z",
-      "link": "https://www.cert.se/2026/12/vagledning-for-att-hantera-aktuella-sarbarheter-i-Microsoft-produkter.html",
-      "summary": "<p>Microsoft kommunicerade i början av december säkerhetsuppdateringar för tre nya sårbarheter som utnyttjas aktivt: CVE-2026-142748, CVE-2026-145705 och CVE-2026-105519.</p>",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": true,
-        "cve": "CVE-2026-142748"
-      }
-    },
-    {
-      "title": "Kritisk sårbarhet i FortiManager och FortiAnalyzer",
-      "source": "CERT-SE",
-      "region": "SE",
-      "date": "2026-12-11T12:10:00.000Z",
-      "link": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-fortimanager-och-fortianalyzer.html",
-      "summary": "<p>Fortinet har publicerat säkerhetsuppdateringar, vilket inkluderar information om en kritisk sårbarhet som påverkar FortiManager och FortiAnalyzer. [1]</p>",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": true,
-        "cve": null
-      }
-    },
-    {
-      "title": "Kritisk sårbarhet i F5 BIG-IP APM",
-      "source": "CERT-SE",
-      "region": "SE",
-      "date": "2026-12-10T12:45:00.000Z",
-      "link": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-f5.html",
-      "summary": "<p>F5 har publicerat information om en kritisk sårbarhet i F5 BIG-IP Access Policy Manager (APM). [1] Sårbarheten har fått beteckningen CVE-2026-145717 och har fått en CVSS-klassning på 9.8.</p>",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": true,
-        "cve": "CVE-2026-145717"
-      }
-    },
     {
       "title": "Lärdomar från Polen: frontlinjen för hybridhot",
       "source": "MCF",
@@ -115,21 +70,6 @@
       }
     },
     {
-      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "source": "BleepingComputer",
-      "region": "INT",
-      "date": "2026-12-16T19:04:36.000Z",
-      "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-      "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
-      "flags": {
-        "activelyExploited": true,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
       "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
       "source": "The Hacker News",
       "region": "INT",
@@ -142,6 +82,51 @@
         "incident": false,
         "swedenRelevant": false,
         "cve": "CVE-2026-131524"
+      }
+    },
+    {
+      "title": "CVE-2026-151754: Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-17T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+      "summary": "Barracuda Networks Email Security Gateway (ESG) – Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful expl…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-151754"
+      }
+    },
+    {
+      "title": "CVE-2026-154269: Drupal Core Missing Authorization Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-17T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+      "summary": "Drupal Core – Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose inform…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-154269"
+      }
+    },
+    {
+      "title": "CVE-2026-133146: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-17T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+      "summary": "Ping Identity PingAM – Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-133146"
       }
     },
     {
@@ -383,14 +368,29 @@
         "swedenRelevant": false,
         "cve": "CVE-2024-37152"
       }
+    },
+    {
+      "title": "CVE-2023-45648: Apache Tomcat Improper Input Validation Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-16T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
+      "summary": "Apache Tomcat – Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2023-45648"
+      }
     }
   ],
   "sources_health": [
     {
       "name": "CERT-SE",
       "region": "SE",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 0
     },
     {
       "name": "MCF",
@@ -408,7 +408,7 @@
       "name": "CISA KEV",
       "region": "INT",
       "ok": true,
-      "count": 25
+      "count": 28
     },
     {
       "name": "CISA",
@@ -419,8 +419,8 @@
     {
       "name": "NCSC-UK",
       "region": "INT",
-      "ok": true,
-      "count": 20
+      "ok": false,
+      "count": 0
     },
     {
       "name": "The Hacker News",
