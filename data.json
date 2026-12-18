@@ -1,74 +1,29 @@
 {
-  "updated": "2026-12-18T12:31:47.720Z",
-  "next_update": "2026-12-18T12:37:00.000Z",
+  "updated": "2026-12-18T17:52:07.337Z",
+  "next_update": "2026-12-18T18:07:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
-  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 4 svensk-akuta signaler, 21 aktivt utnyttjade sårbarheter, 22 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
-  "score": 96,
+  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 1 svensk-akuta signaler, 23 aktivt utnyttjade sårbarheter, 22 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
+  "score": 89,
   "indicators": {
     "total_signals": 24,
-    "sweden_relevant": 4,
-    "sweden_acute": 4,
-    "actively_exploited": 21,
-    "critical": 5,
+    "sweden_relevant": 1,
+    "sweden_acute": 1,
+    "actively_exploited": 23,
+    "critical": 3,
     "authority_alerts": 22,
-    "kev_recent": 18
+    "kev_recent": 21
   },
   "anomaly": {
     "active": false,
-    "baseline": 91,
-    "delta": 5
+    "baseline": 92,
+    "delta": -2
   },
   "level_since": "2026-10-31T05:28:20.950Z",
   "de_escalation": null,
   "down_streak": 0,
   "events": [
-    {
-      "title": "Vägledning för att hantera aktuella sårbarheter i Microsoft-produkter",
-      "source": "CERT-SE",
-      "region": "SE",
-      "date": "2026-12-16T15:20:00.000Z",
-      "link": "https://www.cert.se/2026/12/vagledning-for-att-hantera-aktuella-sarbarheter-i-Microsoft-produkter.html",
-      "summary": "<p>Microsoft kommunicerade i början av december säkerhetsuppdateringar för tre nya sårbarheter som utnyttjas aktivt: CVE-2026-142748, CVE-2026-145705 och CVE-2026-105519.</p>",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": true,
-        "cve": "CVE-2026-142748"
-      }
-    },
-    {
-      "title": "Kritisk sårbarhet i FortiManager och FortiAnalyzer",
-      "source": "CERT-SE",
-      "region": "SE",
-      "date": "2026-12-11T12:10:00.000Z",
-      "link": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-fortimanager-och-fortianalyzer.html",
-      "summary": "<p>Fortinet har publicerat säkerhetsuppdateringar, vilket inkluderar information om en kritisk sårbarhet som påverkar FortiManager och FortiAnalyzer. [1]</p>",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": true,
-        "cve": null
-      }
-    },
-    {
-      "title": "Kritisk sårbarhet i F5 BIG-IP APM",
-      "source": "CERT-SE",
-      "region": "SE",
-      "date": "2026-12-10T12:45:00.000Z",
-      "link": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-f5.html",
-      "summary": "<p>F5 har publicerat information om en kritisk sårbarhet i F5 BIG-IP Access Policy Manager (APM). [1] Sårbarheten har fått beteckningen CVE-2026-145717 och har fått en CVSS-klassning på 9.8.</p>",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": true,
-        "cve": "CVE-2026-145717"
-      }
-    },
     {
       "title": "Lärdomar från Polen: frontlinjen för hybridhot",
       "source": "MCF",
@@ -383,14 +338,59 @@
         "swedenRelevant": false,
         "cve": "CVE-2024-38474"
       }
+    },
+    {
+      "title": "CVE-2024-25608: Liferay Portal and DXP Open Redirect Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-16T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
+      "summary": "Liferay Portal and DXP – Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2024-25608"
+      }
+    },
+    {
+      "title": "CVE-2024-37152: Argo Project Argo CD Improper Authentication Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-16T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
+      "summary": "Argo Project Argo CD – Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2024-37152"
+      }
+    },
+    {
+      "title": "CVE-2023-45648: Apache Tomcat Improper Input Validation Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-16T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
+      "summary": "Apache Tomcat – Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2023-45648"
+      }
     }
   ],
   "sources_health": [
     {
       "name": "CERT-SE",
       "region": "SE",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 0
     },
     {
       "name": "MCF",
