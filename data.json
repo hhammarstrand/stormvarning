@@ -1,44 +1,29 @@
 {
-  "updated": "2026-12-21T09:41:25.163Z",
-  "next_update": "2026-12-21T10:07:00.000Z",
+  "updated": "2026-12-21T19:46:36.342Z",
+  "next_update": "2026-12-21T20:07:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
-  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 4 svensk-akuta signaler, 21 aktivt utnyttjade sårbarheter, 22 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
-  "score": 96,
+  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 21 aktivt utnyttjade sårbarheter, 22 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
+  "score": 94,
   "indicators": {
     "total_signals": 24,
-    "sweden_relevant": 4,
-    "sweden_acute": 4,
+    "sweden_relevant": 3,
+    "sweden_acute": 3,
     "actively_exploited": 21,
     "critical": 5,
     "authority_alerts": 22,
-    "kev_recent": 18
+    "kev_recent": 19
   },
   "anomaly": {
     "active": false,
-    "baseline": 92,
-    "delta": 4
+    "baseline": 93,
+    "delta": 1
   },
   "level_since": "2026-10-31T05:28:20.950Z",
   "de_escalation": null,
   "down_streak": 0,
   "events": [
-    {
-      "title": "Vägledning för att hantera aktuella sårbarheter i Microsoft-produkter",
-      "source": "CERT-SE",
-      "region": "SE",
-      "date": "2026-12-16T15:20:00.000Z",
-      "link": "https://www.cert.se/2026/12/vagledning-for-att-hantera-aktuella-sarbarheter-i-Microsoft-produkter.html",
-      "summary": "<p>Microsoft kommunicerade i början av december säkerhetsuppdateringar för tre nya sårbarheter som utnyttjas aktivt: CVE-2026-142748, CVE-2026-145705 och CVE-2026-105519.</p>",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": true,
-        "cve": "CVE-2026-142748"
-      }
-    },
     {
       "title": "Kritisk sårbarhet i FortiManager och FortiAnalyzer",
       "source": "CERT-SE",
@@ -382,6 +367,21 @@
         "incident": false,
         "swedenRelevant": false,
         "cve": "CVE-2026-120017"
+      }
+    },
+    {
+      "title": "CVE-2025-29927: Vercel Next.js Improper Authorization Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-16T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+      "summary": "Vercel Next.js – \"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2025-29927"
       }
     }
   ],
