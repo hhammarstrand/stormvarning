@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-23T16:30:18.566Z",
-  "next_update": "2026-12-23T16:37:00.000Z",
+  "updated": "2026-12-23T21:31:20.193Z",
+  "next_update": "2026-12-23T21:37:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
-  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 20 aktivt utnyttjade sårbarheter, 20 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
+  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 21 aktivt utnyttjade sårbarheter, 23 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
   "score": 93,
   "indicators": {
     "total_signals": 24,
     "sweden_relevant": 3,
     "sweden_acute": 3,
-    "actively_exploited": 20,
-    "critical": 3,
-    "authority_alerts": 20,
-    "kev_recent": 15
+    "actively_exploited": 21,
+    "critical": 2,
+    "authority_alerts": 23,
+    "kev_recent": 19
   },
   "anomaly": {
     "active": false,
-    "baseline": 93,
-    "delta": 0
+    "baseline": 94,
+    "delta": -1
   },
   "level_since": "2026-10-31T05:28:20.950Z",
   "de_escalation": null,
@@ -67,6 +67,66 @@
         "incident": true,
         "swedenRelevant": true,
         "cve": null
+      }
+    },
+    {
+      "title": "CVE-2026-156442: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-23T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+      "summary": "Quantum CatDV – Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-156442"
+      }
+    },
+    {
+      "title": "CVE-2026-156441: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-23T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+      "summary": "Quantum CatDV – Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the applic…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-156441"
+      }
+    },
+    {
+      "title": "CVE-2026-125615: Six Apart Movable Type OS Command Injection Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-23T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+      "summary": "Six Apart Movable Type – Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-125615"
+      }
+    },
+    {
+      "title": "CVE-2026-144980: Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-23T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+      "summary": "Six Apart Movable Type – Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-144980"
       }
     },
     {
@@ -323,66 +383,6 @@
         "swedenRelevant": false,
         "cve": null
       }
-    },
-    {
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "source": "BleepingComputer",
-      "region": "INT",
-      "date": "2026-12-22T10:05:05.000Z",
-      "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-      "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
-      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-12-22T02:39:40.000Z",
-      "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-145459"
-      }
-    },
-    {
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-12-18T08:56:08.000Z",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. T…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
-      "title": "Siemens Private Mendix Platform",
-      "source": "CISA",
-      "region": "INT",
-      "date": "2026-12-15T12:00:00.000Z",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-09.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the ha…",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
     }
   ],
   "sources_health": [
@@ -408,7 +408,7 @@
       "name": "CISA KEV",
       "region": "INT",
       "ok": true,
-      "count": 15
+      "count": 19
     },
     {
       "name": "CISA",
