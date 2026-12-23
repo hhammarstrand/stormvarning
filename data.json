@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-23T02:12:16.939Z",
-  "next_update": "2026-12-23T02:37:00.000Z",
+  "updated": "2026-12-23T09:02:43.507Z",
+  "next_update": "2026-12-23T09:07:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
-  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 20 aktivt utnyttjade sårbarheter, 20 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
+  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 19 aktivt utnyttjade sårbarheter, 21 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
   "score": 93,
   "indicators": {
     "total_signals": 24,
     "sweden_relevant": 3,
     "sweden_acute": 3,
-    "actively_exploited": 20,
+    "actively_exploited": 19,
     "critical": 4,
-    "authority_alerts": 20,
+    "authority_alerts": 21,
     "kev_recent": 15
   },
   "anomaly": {
@@ -66,21 +66,6 @@
         "critical": false,
         "incident": true,
         "swedenRelevant": true,
-        "cve": null
-      }
-    },
-    {
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-12-17T07:14:15.000Z",
-      "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed v…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
         "cve": null
       }
     },
@@ -382,6 +367,21 @@
         "incident": false,
         "swedenRelevant": false,
         "cve": null
+      }
+    },
+    {
+      "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+      "source": "CISA",
+      "region": "INT",
+      "date": "2026-12-15T12:00:00.000Z",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-04.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project,…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-127148"
       }
     }
   ],
