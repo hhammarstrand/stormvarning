@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-24T21:28:47.839Z",
-  "next_update": "2026-12-24T21:37:00.000Z",
+  "updated": "2026-12-25T01:44:58.060Z",
+  "next_update": "2026-12-25T02:07:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
-  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 21 aktivt utnyttjade sårbarheter, 20 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
-  "score": 93,
+  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 13 aktivt utnyttjade sårbarheter, 14 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
+  "score": 89,
   "indicators": {
     "total_signals": 24,
-    "sweden_relevant": 3,
+    "sweden_relevant": 4,
     "sweden_acute": 3,
-    "actively_exploited": 21,
-    "critical": 2,
-    "authority_alerts": 20,
-    "kev_recent": 16
+    "actively_exploited": 13,
+    "critical": 7,
+    "authority_alerts": 14,
+    "kev_recent": 6
   },
   "anomaly": {
     "active": false,
     "baseline": 94,
-    "delta": -1
+    "delta": -5
   },
   "level_since": "2026-10-31T05:28:20.950Z",
   "de_escalation": null,
@@ -160,156 +160,6 @@
       }
     },
     {
-      "title": "CVE-2026-152070: Acronis Backup Improper Authorization Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-12-18T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
-      "summary": "Acronis Acronis Backup – Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-152070"
-      }
-    },
-    {
-      "title": "CVE-2026-152079: Acronis Backup OS Command Injection Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-12-18T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
-      "summary": "Acronis Acronis Backup – Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-152079"
-      }
-    },
-    {
-      "title": "CVE-2026-146888: Mitel MiCollab OS Command Injection Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-12-18T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
-      "summary": "Mitel MiCollab – Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-146888"
-      }
-    },
-    {
-      "title": "CVE-2026-146879: Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-12-18T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
-      "summary": "Mitel MiCollab – Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service a…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-146879"
-      }
-    },
-    {
-      "title": "CVE-2026-146868: Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-12-18T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
-      "summary": "Mitel MiCollab and MiVoice – Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a s…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-146868"
-      }
-    },
-    {
-      "title": "CVE-2026-146859: Mitel MiCollab OS Command Injection Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-12-18T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
-      "summary": "Mitel MiCollab – Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-146859"
-      }
-    },
-    {
-      "title": "CVE-2026-146857: Mitel MiCollab SQL Injection Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-12-18T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
-      "summary": "Mitel MiCollab – Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-146857"
-      }
-    },
-    {
-      "title": "CVE-2026-155117: Mitel MiCollab Untrusted Search Path Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-12-18T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
-      "summary": "Mitel MiCollab – Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally suppl…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-155117"
-      }
-    },
-    {
-      "title": "CVE-2026-155111: Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-12-18T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
-      "summary": "Mitel MiCollab – Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web se…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-155111"
-      }
-    },
-    {
-      "title": "CVE-2026-155112: Mitel MiCollab OS Command Injection Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-12-18T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
-      "summary": "Mitel MiCollab – Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitiz…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-155112"
-      }
-    },
-    {
       "title": "Exploitation of vulnerabilities affecting Citrix NetScaler ADC and Citrix NetScaler Gateway",
       "source": "NCSC-UK",
       "region": "INT",
@@ -383,6 +233,156 @@
         "swedenRelevant": false,
         "cve": null
       }
+    },
+    {
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-12-22T02:39:40.000Z",
+      "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-145459"
+      }
+    },
+    {
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-12-18T08:56:08.000Z",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. T…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": null
+      }
+    },
+    {
+      "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+      "source": "CISA",
+      "region": "INT",
+      "date": "2026-12-15T12:00:00.000Z",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-04.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project,…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-127148"
+      }
+    },
+    {
+      "title": "Schneider Electric Google Brotli Decoder",
+      "source": "CISA",
+      "region": "INT",
+      "date": "2026-12-15T12:00:00.000Z",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-03.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2S…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": null
+      }
+    },
+    {
+      "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+      "source": "NCSC-UK",
+      "region": "INT",
+      "date": "2026-12-09T12:00:00.000Z",
+      "link": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+      "summary": "The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-142748"
+      }
+    },
+    {
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-12-24T09:24:16.000Z",
+      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-107101"
+      }
+    },
+    {
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "source": "BleepingComputer",
+      "region": "INT",
+      "date": "2026-12-23T20:56:29.000Z",
+      "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+      "flags": {
+        "activelyExploited": false,
+        "critical": false,
+        "incident": true,
+        "swedenRelevant": false,
+        "cve": null
+      }
+    },
+    {
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-12-23T15:43:25.000Z",
+      "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": null
+      }
+    },
+    {
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-12-22T14:53:38.000Z",
+      "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": false,
+        "incident": true,
+        "swedenRelevant": false,
+        "cve": null
+      }
+    },
+    {
+      "title": "Säkerställ beredskap för cyberhot inför jul- och nyårshelgerna",
+      "source": "CERT-SE",
+      "region": "SE",
+      "date": "2026-12-22T13:05:00.000Z",
+      "link": "https://www.cert.se/2026/12/sakerstall-beredskap-for-cyberhot-infor-jul-och-nyarshelgerna.html",
+      "summary": "<p>Hösten har präglats av ett stort antal cyberhot och användandet av avancerade AI-modeller för att hitta och utnyttja sårbarheter. Det har medfört en hög belastning på många verksamheter. Samtidigt som cyberangreppen ökat kraftigt minskar nu organisationer sin bemanning under…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": true,
+        "cve": null
+      }
     }
   ],
   "sources_health": [
@@ -408,7 +408,7 @@
       "name": "CISA KEV",
       "region": "INT",
       "ok": true,
-      "count": 16
+      "count": 6
     },
     {
       "name": "CISA",
