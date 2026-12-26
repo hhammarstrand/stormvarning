@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-26T15:14:51.748Z",
-  "next_update": "2026-12-26T15:37:00.000Z",
+  "updated": "2026-12-26T19:40:23.033Z",
+  "next_update": "2026-12-26T20:07:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
-  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 12 aktivt utnyttjade sårbarheter, 14 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
-  "score": 89,
+  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 11 aktivt utnyttjade sårbarheter, 15 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
+  "score": 88,
   "indicators": {
     "total_signals": 24,
-    "sweden_relevant": 4,
+    "sweden_relevant": 5,
     "sweden_acute": 3,
-    "actively_exploited": 12,
+    "actively_exploited": 11,
     "critical": 8,
-    "authority_alerts": 14,
+    "authority_alerts": 15,
     "kev_recent": 6
   },
   "anomaly": {
     "active": false,
     "baseline": 94,
-    "delta": -5
+    "delta": -6
   },
   "level_since": "2026-10-31T05:28:20.950Z",
   "de_escalation": null,
@@ -220,21 +220,6 @@
       }
     },
     {
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "source": "BleepingComputer",
-      "region": "INT",
-      "date": "2026-12-23T09:34:17.000Z",
-      "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
       "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
       "source": "The Hacker News",
       "region": "INT",
@@ -382,6 +367,21 @@
         "incident": false,
         "swedenRelevant": true,
         "cve": null
+      }
+    },
+    {
+      "title": "NCSC – CERT-SE veckobrev v.51",
+      "source": "CERT-SE",
+      "region": "SE",
+      "date": "2026-12-18T10:15:00.000Z",
+      "link": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v51.html",
+      "summary": "<p>I veckan publicerades ett blixtmeddelande med anledning av en sårbarhet i VPN-webbservern i Cisco Secure Firewall Adaptive Security Appliance (ASA) Software och Cisco Secure Firewall Threat Defense (FTD) Software. Sårbarheten CVE-2026-131524 har fått en CVSS-klassning på 10.0…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": true,
+        "cve": "CVE-2026-131524"
       }
     }
   ],
