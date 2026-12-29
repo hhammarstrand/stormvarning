@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-28T20:46:09.160Z",
-  "next_update": "2026-12-28T21:07:00.000Z",
+  "updated": "2026-12-29T03:38:04.016Z",
+  "next_update": "2026-12-29T04:07:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
-  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 16 aktivt utnyttjade sårbarheter, 16 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
-  "score": 91,
+  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 13 aktivt utnyttjade sårbarheter, 14 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
+  "score": 90,
   "indicators": {
     "total_signals": 24,
     "sweden_relevant": 3,
     "sweden_acute": 3,
-    "actively_exploited": 16,
-    "critical": 8,
-    "authority_alerts": 16,
-    "kev_recent": 9
+    "actively_exploited": 13,
+    "critical": 10,
+    "authority_alerts": 14,
+    "kev_recent": 7
   },
   "anomaly": {
     "active": false,
     "baseline": 92,
-    "delta": -1
+    "delta": -2
   },
   "level_since": "2026-10-31T05:28:20.950Z",
   "de_escalation": null,
@@ -190,36 +190,6 @@
       }
     },
     {
-      "title": "CVE-2026-138442: ServiceNow AI Platform Unsafe Reflection Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-12-22T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
-      "summary": "ServiceNow ServiceNow AI Platform – ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-138442"
-      }
-    },
-    {
-      "title": "CVE-2026-145459: Apple iOS and iPadOS SQL Injection Vulnerability",
-      "source": "CISA KEV",
-      "region": "INT",
-      "date": "2026-12-22T00:00:00.000Z",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
-      "summary": "Apple iOS and iPadOS – Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-145459"
-      }
-    },
-    {
       "title": "Exploitation of vulnerabilities affecting Citrix NetScaler ADC and Citrix NetScaler Gateway",
       "source": "NCSC-UK",
       "region": "INT",
@@ -256,21 +226,6 @@
       "date": "2026-12-24T16:02:30.000Z",
       "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "source": "BleepingComputer",
-      "region": "INT",
-      "date": "2026-12-24T13:02:50.000Z",
-      "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
       "flags": {
         "activelyExploited": true,
         "critical": false,
@@ -383,6 +338,51 @@
         "swedenRelevant": false,
         "cve": null
       }
+    },
+    {
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-12-24T09:24:16.000Z",
+      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-107101"
+      }
+    },
+    {
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-12-23T15:43:25.000Z",
+      "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": true,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": null
+      }
+    },
+    {
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-12-22T14:53:38.000Z",
+      "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6…",
+      "flags": {
+        "activelyExploited": false,
+        "critical": false,
+        "incident": true,
+        "swedenRelevant": false,
+        "cve": null
+      }
     }
   ],
   "sources_health": [
@@ -408,7 +408,7 @@
       "name": "CISA KEV",
       "region": "INT",
       "ok": true,
-      "count": 9
+      "count": 7
     },
     {
       "name": "CISA",
