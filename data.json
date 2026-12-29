@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-29T12:21:49.337Z",
-  "next_update": "2026-12-29T12:37:00.000Z",
+  "updated": "2026-12-29T20:26:16.945Z",
+  "next_update": "2026-12-29T20:37:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
-  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 13 aktivt utnyttjade sårbarheter, 14 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
-  "score": 91,
+  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 17 aktivt utnyttjade sårbarheter, 17 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
+  "score": 92,
   "indicators": {
     "total_signals": 24,
     "sweden_relevant": 3,
     "sweden_acute": 3,
-    "actively_exploited": 13,
-    "critical": 11,
-    "authority_alerts": 14,
-    "kev_recent": 7
+    "actively_exploited": 17,
+    "critical": 7,
+    "authority_alerts": 17,
+    "kev_recent": 11
   },
   "anomaly": {
     "active": false,
     "baseline": 92,
-    "delta": -1
+    "delta": 0
   },
   "level_since": "2026-10-31T05:28:20.950Z",
   "de_escalation": null,
@@ -82,6 +82,66 @@
         "incident": false,
         "swedenRelevant": false,
         "cve": null
+      }
+    },
+    {
+      "title": "CVE-2026-161211: Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-29T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+      "summary": "Validator Nu.Validator – Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-161211"
+      }
+    },
+    {
+      "title": "CVE-2026-52728: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-29T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+      "summary": "pluginsGLPI GenericObject – pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leadin…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-52728"
+      }
+    },
+    {
+      "title": "CVE-2020-15175: Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-29T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+      "summary": "GLPI Project / Teclib GLPI – Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files dir…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2020-15175"
+      }
+    },
+    {
+      "title": "CVE-2026-149358: CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "source": "CISA KEV",
+      "region": "INT",
+      "date": "2026-12-29T00:00:00.000Z",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+      "summary": "CAREL boss Supervisors – CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide adminis…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": "CVE-2026-149358"
       }
     },
     {
@@ -265,21 +325,6 @@
       }
     },
     {
-      "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-      "source": "CISA",
-      "region": "INT",
-      "date": "2026-12-15T12:00:00.000Z",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-04.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project,…",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-127148"
-      }
-    },
-    {
       "title": "Schneider Electric Google Brotli Decoder",
       "source": "CISA",
       "region": "INT",
@@ -310,12 +355,12 @@
       }
     },
     {
-      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "source": "The Hacker News",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "source": "BleepingComputer",
       "region": "INT",
-      "date": "2026-12-29T07:50:25.000Z",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical fu…",
+      "date": "2026-12-29T19:17:32.000Z",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
       "flags": {
         "activelyExploited": false,
         "critical": true,
@@ -325,63 +370,18 @@
       }
     },
     {
-      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
       "source": "The Hacker News",
       "region": "INT",
-      "date": "2026-12-29T03:36:54.000Z",
-      "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-      "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vul…",
+      "date": "2026-12-29T12:31:15.000Z",
+      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) id…",
       "flags": {
         "activelyExploited": false,
         "critical": true,
         "incident": false,
         "swedenRelevant": false,
         "cve": null
-      }
-    },
-    {
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-12-28T04:16:20.000Z",
-      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw o…",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-12-25T15:53:47.000Z",
-      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10…",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-12-24T09:24:16.000Z",
-      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host…",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": "CVE-2026-107101"
       }
     }
   ],
@@ -408,7 +408,7 @@
       "name": "CISA KEV",
       "region": "INT",
       "ok": true,
-      "count": 7
+      "count": 11
     },
     {
       "name": "CISA",
