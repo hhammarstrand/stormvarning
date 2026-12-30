@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-30T01:34:01.554Z",
-  "next_update": "2026-12-30T01:37:00.000Z",
+  "updated": "2026-12-30T08:37:34.833Z",
+  "next_update": "2026-12-30T09:07:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
-  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 14 aktivt utnyttjade sårbarheter, 13 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
+  "reasoning": "Bedömningen är gjord med en deterministisk heuristik eftersom AI-analysen inte var tillgänglig. Underlag: 3 svensk-akuta signaler, 15 aktivt utnyttjade sårbarheter, 13 myndighetsvarningar. Följ CERT-SE och MCF för bekräftad information.",
   "score": 91,
   "indicators": {
     "total_signals": 24,
     "sweden_relevant": 3,
     "sweden_acute": 3,
-    "actively_exploited": 14,
-    "critical": 10,
+    "actively_exploited": 15,
+    "critical": 9,
     "authority_alerts": 13,
     "kev_recent": 7
   },
@@ -205,6 +205,21 @@
       }
     },
     {
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-12-30T05:18:45.000Z",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Deta…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": null
+      }
+    },
+    {
       "title": "PaperCut patches seven flaws exploited in zero-day attacks",
       "source": "BleepingComputer",
       "region": "INT",
@@ -361,21 +376,6 @@
       "date": "2026-12-29T03:36:54.000Z",
       "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
       "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vul…",
-      "flags": {
-        "activelyExploited": false,
-        "critical": true,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-12-28T04:16:20.000Z",
-      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw o…",
       "flags": {
         "activelyExploited": false,
         "critical": true,
