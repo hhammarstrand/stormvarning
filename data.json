@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T03:39:25.981Z",
-  "next_update": "2026-12-31T04:07:00.000Z",
+  "updated": "2026-12-31T12:10:23.183Z",
+  "next_update": "2026-12-31T12:37:00.000Z",
   "level": "gul",
   "level_label": "Gul – förhöjd hotnivå",
   "summary": "Förhöjda indikatorer: akuta signaler med svensk koppling. Automatisk heuristik (ingen AI-bedömning).",
@@ -310,6 +310,21 @@
       }
     },
     {
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "source": "The Hacker News",
+      "region": "INT",
+      "date": "2026-12-31T08:48:35.000Z",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Th…",
+      "flags": {
+        "activelyExploited": true,
+        "critical": false,
+        "incident": false,
+        "swedenRelevant": false,
+        "cve": null
+      }
+    },
+    {
       "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
       "source": "The Hacker News",
       "region": "INT",
@@ -361,21 +376,6 @@
       "date": "2026-12-28T17:00:39.000Z",
       "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
       "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers…",
-      "flags": {
-        "activelyExploited": true,
-        "critical": false,
-        "incident": false,
-        "swedenRelevant": false,
-        "cve": null
-      }
-    },
-    {
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "source": "The Hacker News",
-      "region": "INT",
-      "date": "2026-12-24T16:02:30.000Z",
-      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said…",
       "flags": {
         "activelyExploited": true,
         "critical": false,
